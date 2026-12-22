@@ -18,6 +18,12 @@ export interface Book {
   'author' : string,
   'uploadedAt' : bigint,
 }
+export interface Dua {
+  'id' : string,
+  'text' : string,
+  'aminCount' : bigint,
+  'createdAt' : bigint,
+}
 export type ExternalBlob = Uint8Array;
 export interface TransformationInput {
   'context' : Uint8Array,
@@ -69,7 +75,7 @@ export interface _SERVICE {
   'addBook' : ActorMethod<[string, string, string, string, ExternalBlob], Book>,
   'assignCallerUserRole' : ActorMethod<[Principal, UserRole], undefined>,
   'deleteBook' : ActorMethod<[string], undefined>,
-  'fetchPrayerTimes' : ActorMethod<[string], string>,
+  'fetchPrayerTimes' : ActorMethod<[string, string], string>,
   'fetchQuranVerse' : ActorMethod<[bigint, bigint], string>,
   'getBook' : ActorMethod<[string], Book>,
   'getCallerUserProfile' : ActorMethod<[], [] | [UserProfile]>,
@@ -79,6 +85,9 @@ export interface _SERVICE {
   'getUserProfile' : ActorMethod<[Principal], [] | [UserProfile]>,
   'isCallerAdmin' : ActorMethod<[], boolean>,
   'listBooks' : ActorMethod<[], Array<Book>>,
+  'submitDua' : ActorMethod<[string], string>,
+  'listDuas' : ActorMethod<[], Array<Dua>>,
+  'aminDua' : ActorMethod<[string], undefined>,
   'saveCallerUserProfile' : ActorMethod<[UserProfile], undefined>,
   'transform' : ActorMethod<[TransformationInput], TransformationOutput>,
 }
