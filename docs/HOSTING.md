@@ -20,7 +20,7 @@ Mainnet deployment requires an ICP identity that controls the canisters and enou
 4. Run:
 
    ```bash
-   ./deploy-mainnet.sh
+   bash deploy-mainnet.sh
    ```
 
 The script deploys both canisters to the `ic` environment and prints their IDs. It does not create a wallet, purchase ICP, or fund canisters automatically.
