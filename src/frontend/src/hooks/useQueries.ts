@@ -29,17 +29,18 @@ export function useIsAdmin() {
 
 export function useStatistics() {
   const { actor, isFetching } = useActor();
+  const { data: isAdmin, isLoading: isAdminLoading } = useIsAdmin();
   return useQuery<{ prayerCount: bigint; quranCount: bigint }>({
     queryKey: ["statistics"],
     queryFn: async () => {
-      if (!actor) return { prayerCount: 0n, quranCount: 0n };
+      if (!actor || !isAdmin) throw new Error("Administrator access required");
       const [prayerCount, quranCount] = await Promise.all([
         actor.getPrayerSearchCount(),
         actor.getQuranSearchCount(),
       ]);
       return { prayerCount, quranCount };
     },
-    enabled: !!actor && !isFetching,
+    enabled: !!actor && !isFetching && !isAdminLoading && isAdmin === true,
   });
 }
 
