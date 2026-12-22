@@ -4,9 +4,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Textarea } from "@/components/ui/textarea";
 import {
   BarChart3,
-  KeyRound,
   Loader2,
-  ShieldAlert,
   Trash2,
   Upload,
 } from "lucide-react";
@@ -20,16 +18,13 @@ import {
   useDeleteBook,
   useListBooks,
   useStatistics,
+  useIsAdmin,
 } from "../hooks/useQueries";
 
-const ADMIN_PASSWORD = "admin123";
 
 export default function AdminPage() {
   const { t } = useI18n();
-  const [authenticated, setAuthenticated] = useState(false);
-  const [passwordInput, setPasswordInput] = useState("");
-  const [passwordError, setPasswordError] = useState(false);
-
+  const { data: isAdmin, isLoading: isAdminLoading } = useIsAdmin();
   const { data: stats } = useStatistics();
   const { data: books } = useListBooks();
   const addBook = useAddBook();
@@ -41,15 +36,6 @@ export default function AdminPage() {
   const [pdfFile, setPdfFile] = useState<File | null>(null);
   const [uploadProgress, setUploadProgress] = useState(0);
   const fileInputRef = useRef<HTMLInputElement>(null);
-
-  const handleLogin = () => {
-    if (passwordInput === ADMIN_PASSWORD) {
-      setAuthenticated(true);
-      setPasswordError(false);
-    } else {
-      setPasswordError(true);
-    }
-  };
 
   const handleUpload = async () => {
     if (!title || !author || !pdfFile) return;
@@ -82,63 +68,23 @@ export default function AdminPage() {
     }
   };
 
-  if (!authenticated) {
+  if (isAdminLoading) {
     return (
       <div className="islamic-bg-pattern min-h-screen flex items-center justify-center">
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="card-gradient rounded-2xl p-10 text-center text-white gold-glow max-w-sm w-full mx-4"
-        >
-          <div
-            className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-5"
-            style={{
-              backgroundColor: "oklch(var(--islamic-gold) / 0.15)",
-              border: "2px solid oklch(var(--islamic-gold))",
-            }}
-          >
-            <KeyRound
-              className="w-7 h-7"
-              style={{ color: "oklch(var(--islamic-gold))" }}
-            />
-          </div>
-          <h2 className="text-2xl font-bold mb-1">{t("admin")}</h2>
-          <p className="text-white/50 text-sm mb-6">
-            Daxil olmaq üçün parolu daxil edin
+        <Loader2 className="w-8 h-8 animate-spin text-white" />
+      </div>
+    );
+  }
+
+  if (!isAdmin) {
+    return (
+      <div className="islamic-bg-pattern min-h-screen flex items-center justify-center px-4">
+        <div className="card-gradient rounded-2xl p-10 text-center text-white max-w-sm w-full">
+          <h2 className="text-2xl font-bold mb-2">{t("admin")}</h2>
+          <p className="text-white/60 text-sm">
+            Bu bölməyə giriş üçün administrator hesabı ilə daxil ol.
           </p>
-          <div className="space-y-3">
-            <Input
-              type="password"
-              placeholder="Parol"
-              value={passwordInput}
-              onChange={(e) => {
-                setPasswordInput(e.target.value);
-                setPasswordError(false);
-              }}
-              onKeyDown={(e) => e.key === "Enter" && handleLogin()}
-              className={`bg-white/10 border-white/20 text-white placeholder-white/40 text-center tracking-widest text-lg ${
-                passwordError ? "border-red-400" : ""
-              }`}
-              data-ocid="admin.password_input"
-            />
-            {passwordError && (
-              <p className="text-red-400 text-sm">
-                Parol yanlışdır. Yenidən cəhd edin.
-              </p>
-            )}
-            <Button
-              data-ocid="admin.primary_button"
-              onClick={handleLogin}
-              className="rounded-full px-8 font-semibold w-full"
-              style={{
-                backgroundColor: "oklch(var(--islamic-gold))",
-                color: "oklch(var(--islamic-dark))",
-              }}
-            >
-              Daxil ol
-            </Button>
-          </div>
-        </motion.div>
+        </div>
       </div>
     );
   }

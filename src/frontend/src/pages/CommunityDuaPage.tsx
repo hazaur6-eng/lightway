@@ -1,61 +1,57 @@
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { AnimatePresence, motion } from "motion/react";
-import { useEffect, useState } from "react";
-
-interface Dua {
-  id: string;
-  text: string;
-  aminCount: number;
-  createdAt: number;
-}
-
-const STORAGE_KEY = "community-duas";
-
-function loadDuas(): Dua[] {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    return raw ? JSON.parse(raw) : [];
-  } catch {
-    return [];
-  }
-}
-
-function saveDuas(duas: Dua[]) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(duas));
-}
+import { useState } from "react";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import type { Dua } from "../backend";
+import { useActor } from "../hooks/useActor";
 
 export default function CommunityDuaPage() {
-  const [duas, setDuas] = useState<Dua[]>(() =>
-    loadDuas().sort((a, b) => b.createdAt - a.createdAt),
-  );
+  const { actor, isFetching } = useActor();
+  const queryClient = useQueryClient();
   const [text, setText] = useState("");
   const [submitted, setSubmitted] = useState(false);
 
-  useEffect(() => {
-    saveDuas(duas);
-  }, [duas]);
+  const { data: duas = [], isLoading, isError } = useQuery<Dua[]>({
+    queryKey: ["duas"],
+    queryFn: async () => {
+      if (!actor) return [];
+      return actor.listDuas();
+    },
+    enabled: !!actor && !isFetching,
+  });
+
+  const submitDua = useMutation({
+    mutationFn: async (value: string) => {
+      if (!actor) throw new Error("Backend bağlantısı hazır deyil");
+      return actor.submitDua(value);
+    },
+    onSuccess: async () => {
+      await queryClient.invalidateQueries({ queryKey: ["duas"] });
+      setText("");
+      setSubmitted(true);
+      window.setTimeout(() => setSubmitted(false), 3000);
+    },
+  });
+
+  const aminDua = useMutation({
+    mutationFn: async (id: string) => {
+      if (!actor) throw new Error("Backend bağlantısı hazır deyil");
+      return actor.aminDua(id);
+    },
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: ["duas"] }),
+  });
 
   const handleSubmit = () => {
     const trimmed = text.trim();
-    if (!trimmed || trimmed.length > 300) return;
-    const newDua: Dua = {
-      id: Date.now().toString(),
-      text: trimmed,
-      aminCount: 0,
-      createdAt: Date.now(),
-    };
-    setDuas((prev) => [newDua, ...prev]);
-    setText("");
-    setSubmitted(true);
-    setTimeout(() => setSubmitted(false), 3000);
+    if (!trimmed || trimmed.length > 300 || submitDua.isPending) return;
+    submitDua.mutate(trimmed);
   };
 
   const handleAmin = (id: string) => {
-    setDuas((prev) =>
-      prev.map((d) => (d.id === id ? { ...d, aminCount: d.aminCount + 1 } : d)),
-    );
+    if (!aminDua.isPending) aminDua.mutate(id);
   };
+
 
   return (
     <div
@@ -97,7 +93,7 @@ export default function CommunityDuaPage() {
           <span className="text-white/30 text-xs">{text.length}/300</span>
           <Button
             onClick={handleSubmit}
-            disabled={!text.trim() || text.length > 300}
+            disabled={!text.trim() || text.length > 300 || submitDua.isPending}
             size="sm"
             className="font-semibold"
             style={{
@@ -109,6 +105,9 @@ export default function CommunityDuaPage() {
             🤲 Dua et
           </Button>
         </div>
+        {submitDua.isError && (
+          <p className="text-red-400 text-xs mt-2">Dua paylaşılmadı. Yenidən cəhd edin.</p>
+        )}
         {submitted && (
           <p
             className="text-green-400 text-xs mt-2"
@@ -125,7 +124,13 @@ export default function CommunityDuaPage() {
           Paylaşılan Dualar
         </p>
 
-        {duas.length === 0 && (
+        {isLoading && (
+          <p className="text-center py-8 text-white/40 text-sm">Dualar yüklənir...</p>
+        )}
+        {isError && (
+          <p className="text-center py-8 text-red-400 text-sm">Duaları yükləmək mümkün olmadı.</p>
+        )}
+        {!isLoading && !isError && duas.length === 0 && (
           <div
             className="text-center py-12 text-white/30 text-sm"
             data-ocid="community.empty_state"
@@ -155,11 +160,12 @@ export default function CommunityDuaPage() {
               </p>
               <div className="flex items-center justify-between">
                 <span className="text-white/25 text-xs">
-                  {new Date(dua.createdAt).toLocaleDateString()}
+                  {new Date(Number(dua.createdAt / 1_000_000n)).toLocaleDateString()}
                 </span>
                 <button
                   type="button"
                   onClick={() => handleAmin(dua.id)}
+                  disabled={aminDua.isPending}
                   className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold transition-all active:scale-95"
                   style={{
                     background: "oklch(var(--islamic-gold) / 0.12)",
@@ -175,7 +181,7 @@ export default function CommunityDuaPage() {
                       background: "oklch(var(--islamic-gold) / 0.2)",
                     }}
                   >
-                    {dua.aminCount}
+                    {Number(dua.aminCount)}
                   </span>
                 </button>
               </div>

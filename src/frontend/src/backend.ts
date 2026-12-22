@@ -134,6 +134,12 @@ export enum UserRole {
     user = "user",
     guest = "guest"
 }
+export interface Dua {
+    id: string;
+    text: string;
+    aminCount: bigint;
+    createdAt: bigint;
+}
 export interface backendInterface {
     _caffeineStorageBlobIsLive(hash: Uint8Array): Promise<boolean>;
     _caffeineStorageBlobsToDelete(): Promise<Array<Uint8Array>>;
@@ -145,7 +151,7 @@ export interface backendInterface {
     addBook(id: string, title: string, author: string, description: string, blob: ExternalBlob): Promise<Book>;
     assignCallerUserRole(user: Principal, role: UserRole): Promise<void>;
     deleteBook(id: string): Promise<void>;
-    fetchPrayerTimes(city: string): Promise<string>;
+    fetchPrayerTimes(city: string, country: string): Promise<string>;
     fetchQuranVerse(surah: bigint, ayah: bigint): Promise<string>;
     getBook(id: string): Promise<Book>;
     getCallerUserProfile(): Promise<UserProfile | null>;
@@ -155,6 +161,9 @@ export interface backendInterface {
     getUserProfile(user: Principal): Promise<UserProfile | null>;
     isCallerAdmin(): Promise<boolean>;
     listBooks(): Promise<Array<Book>>;
+    submitDua(text: string): Promise<string>;
+    listDuas(): Promise<Array<Dua>>;
+    aminDua(id: string): Promise<void>;
     saveCallerUserProfile(profile: UserProfile): Promise<void>;
     transform(input: TransformationInput): Promise<TransformationOutput>;
 }
@@ -301,17 +310,17 @@ export class Backend implements backendInterface {
             return result;
         }
     }
-    async fetchPrayerTimes(arg0: string): Promise<string> {
+    async fetchPrayerTimes(arg0: string, arg1: string): Promise<string> {
         if (this.processError) {
             try {
-                const result = await this.actor.fetchPrayerTimes(arg0);
+                const result = await this.actor.fetchPrayerTimes(arg0, arg1);
                 return result;
             } catch (e) {
                 this.processError(e);
                 throw new Error("unreachable");
             }
         } else {
-            const result = await this.actor.fetchPrayerTimes(arg0);
+            const result = await this.actor.fetchPrayerTimes(arg0, arg1);
             return result;
         }
     }
@@ -440,6 +449,27 @@ export class Backend implements backendInterface {
             const result = await this.actor.listBooks();
             return from_candid_vec_n17(this._uploadFile, this._downloadFile, result);
         }
+    }
+    async submitDua(arg0: string): Promise<string> {
+        if (this.processError) {
+            try { return await this.actor.submitDua(arg0); }
+            catch (e) { this.processError(e); throw new Error("unreachable"); }
+        }
+        return this.actor.submitDua(arg0);
+    }
+    async listDuas(): Promise<Array<Dua>> {
+        if (this.processError) {
+            try { return await this.actor.listDuas(); }
+            catch (e) { this.processError(e); throw new Error("unreachable"); }
+        }
+        return this.actor.listDuas();
+    }
+    async aminDua(arg0: string): Promise<void> {
+        if (this.processError) {
+            try { return await this.actor.aminDua(arg0); }
+            catch (e) { this.processError(e); throw new Error("unreachable"); }
+        }
+        return this.actor.aminDua(arg0);
     }
     async saveCallerUserProfile(arg0: UserProfile): Promise<void> {
         if (this.processError) {
