@@ -28,6 +28,12 @@ export const Book = IDL.Record({
   'author' : IDL.Text,
   'uploadedAt' : IDL.Int,
 });
+export const Dua = IDL.Record({
+  'id' : IDL.Text,
+  'text' : IDL.Text,
+  'aminCount' : IDL.Nat,
+  'createdAt' : IDL.Int,
+});
 export const UserRole = IDL.Variant({
   'admin' : IDL.Null,
   'user' : IDL.Null,
@@ -88,7 +94,7 @@ export const idlService = IDL.Service({
     ),
   'assignCallerUserRole' : IDL.Func([IDL.Principal, UserRole], [], []),
   'deleteBook' : IDL.Func([IDL.Text], [], []),
-  'fetchPrayerTimes' : IDL.Func([IDL.Text], [IDL.Text], []),
+  'fetchPrayerTimes' : IDL.Func([IDL.Text, IDL.Text], [IDL.Text], []),
   'fetchQuranVerse' : IDL.Func([IDL.Nat, IDL.Nat], [IDL.Text], []),
   'getBook' : IDL.Func([IDL.Text], [Book], ['query']),
   'getCallerUserProfile' : IDL.Func([], [IDL.Opt(UserProfile)], ['query']),
@@ -102,6 +108,9 @@ export const idlService = IDL.Service({
     ),
   'isCallerAdmin' : IDL.Func([], [IDL.Bool], ['query']),
   'listBooks' : IDL.Func([], [IDL.Vec(Book)], ['query']),
+  'submitDua' : IDL.Func([IDL.Text], [IDL.Text], []),
+  'listDuas' : IDL.Func([], [IDL.Vec(Dua)], ['query']),
+  'aminDua' : IDL.Func([IDL.Text], [], []),
   'saveCallerUserProfile' : IDL.Func([UserProfile], [], []),
   'transform' : IDL.Func(
       [TransformationInput],
@@ -132,6 +141,12 @@ export const idlFactory = ({ IDL }) => {
     'description' : IDL.Text,
     'author' : IDL.Text,
     'uploadedAt' : IDL.Int,
+  });
+  const Dua = IDL.Record({
+    'id' : IDL.Text,
+    'text' : IDL.Text,
+    'aminCount' : IDL.Nat,
+    'createdAt' : IDL.Int,
   });
   const UserRole = IDL.Variant({
     'admin' : IDL.Null,
@@ -190,7 +205,7 @@ export const idlFactory = ({ IDL }) => {
       ),
     'assignCallerUserRole' : IDL.Func([IDL.Principal, UserRole], [], []),
     'deleteBook' : IDL.Func([IDL.Text], [], []),
-    'fetchPrayerTimes' : IDL.Func([IDL.Text], [IDL.Text], []),
+    'fetchPrayerTimes' : IDL.Func([IDL.Text, IDL.Text], [IDL.Text], []),
     'fetchQuranVerse' : IDL.Func([IDL.Nat, IDL.Nat], [IDL.Text], []),
     'getBook' : IDL.Func([IDL.Text], [Book], ['query']),
     'getCallerUserProfile' : IDL.Func([], [IDL.Opt(UserProfile)], ['query']),
@@ -204,6 +219,9 @@ export const idlFactory = ({ IDL }) => {
       ),
     'isCallerAdmin' : IDL.Func([], [IDL.Bool], ['query']),
     'listBooks' : IDL.Func([], [IDL.Vec(Book)], ['query']),
+    'submitDua' : IDL.Func([IDL.Text], [IDL.Text], []),
+    'listDuas' : IDL.Func([], [IDL.Vec(Dua)], ['query']),
+    'aminDua' : IDL.Func([IDL.Text], [], []),
     'saveCallerUserProfile' : IDL.Func([UserProfile], [], []),
     'transform' : IDL.Func(
         [TransformationInput],
