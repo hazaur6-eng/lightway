@@ -58,7 +58,7 @@ export interface backendInterface {
     addBook(id: string, title: string, author: string, description: string, blob: ExternalBlob): Promise<Book>;
     assignCallerUserRole(user: Principal, role: UserRole): Promise<void>;
     deleteBook(id: string): Promise<void>;
-    fetchPrayerTimes(city: string): Promise<string>;
+    fetchPrayerTimes(city: string, country: string): Promise<string>;
     fetchQuranVerse(surah: bigint, ayah: bigint): Promise<string>;
     getBook(id: string): Promise<Book>;
     getCallerUserProfile(): Promise<UserProfile | null>;
