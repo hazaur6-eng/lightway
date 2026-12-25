@@ -1,0 +1,4342 @@
+[
+  {
+    "id": "herfler",
+    "title": "Hərflər",
+    "about": "28 hərfi oxşar şəkillərinə görə, qrup-qrup tanıyın.",
+    "lessons": [
+      {
+        "id": "h1",
+        "title": "Bir şəkil, fərqli nöqtə",
+        "goal": "ا ب ت ث ن ي",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Ərəbcə sağdan sola yazılır və oxunur. Bir çox hərfin şəkli eynidir, onları yalnız nöqtələr fərqləndirir. Ona görə hərfləri tək-tək yox, qrup-qrup öyrənirik."
+          },
+          {
+            "t": "letters",
+            "letters": [
+              {
+                "ar": "ا",
+                "name": "Əlif",
+                "sound": "ā (uzun)",
+                "tip": "Düz xətt. Öz səsi yoxdur: əvvəlki səsi uzadır, yaxud həmzəni daşıyır.",
+                "word": {
+                  "ar": "قَالَ",
+                  "latin": "qālə",
+                  "az": "dedi",
+                  "q": "2:30:2"
+                }
+              },
+              {
+                "ar": "ب",
+                "name": "Bə",
+                "sound": "b",
+                "tip": "Bir nöqtə altda.",
+                "word": {
+                  "ar": "بَيْتٍ",
+                  "latin": "beytin",
+                  "az": "ev",
+                  "q": "3:96:3"
+                }
+              },
+              {
+                "ar": "ت",
+                "name": "Tə",
+                "sound": "t",
+                "tip": "İki nöqtə üstdə.",
+                "word": {
+                  "ar": "تَجْرِي",
+                  "latin": "təcrī",
+                  "az": "axır (su, çay)",
+                  "q": "2:25:9"
+                }
+              },
+              {
+                "ar": "ث",
+                "name": "S̱ə",
+                "sound": "s̱",
+                "tip": "Üç nöqtə üstdə. Dilin ucu dişlərin arasında deyilən yumşaq \"s\".",
+                "word": {
+                  "ar": "ثُمَّ",
+                  "latin": "s̱ummə",
+                  "az": "sonra",
+                  "q": "2:28:7"
+                }
+              },
+              {
+                "ar": "ن",
+                "name": "Nun",
+                "sound": "n",
+                "tip": "Bir nöqtə üstdə. Qövsü dərindir.",
+                "word": {
+                  "ar": "نُورٌ",
+                  "latin": "nūrun",
+                  "az": "nur, işıq",
+                  "q": "5:15:21"
+                }
+              },
+              {
+                "ar": "ي",
+                "name": "Yə",
+                "sound": "y, uzun ī",
+                "tip": "İki nöqtə altda.",
+                "word": {
+                  "ar": "يَوْمِ",
+                  "latin": "yəvmi",
+                  "az": "gün",
+                  "q": "1:4:2"
+                }
+              }
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Ərəbcə hansı tərəfdən oxunur?",
+            "a": "Sağdan sola",
+            "wrong": ["Soldan sağa", "Yuxarıdan aşağı"]
+          },
+          {
+            "q": "Bu hərfi ب hərfindən nə fərqləndirir?",
+            "ar": "ت",
+            "a": "İki nöqtə üstdədir",
+            "wrong": ["Bir nöqtə altdadır", "Nöqtəsi yoxdur"]
+          }
+        ]
+      },
+      {
+        "id": "h2",
+        "title": "Cim ailəsi: bir şəkil, üç hərf",
+        "goal": "ج ح خ",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Bu üç hərf eyni şəkildədir. Nöqtə altda olanda \"c\", nöqtə olmayanda nəfəsli \"ḥ\", nöqtə üstdə olanda \"x\" oxunur."
+          },
+          {
+            "t": "letters",
+            "letters": [
+              {
+                "ar": "ج",
+                "name": "Cim",
+                "sound": "c",
+                "tip": "Nöqtə altda. Bizim \"c\" kimidir.",
+                "word": {
+                  "ar": "جَنَّةٍ",
+                  "latin": "cənnətin",
+                  "az": "bağ, cənnət",
+                  "q": "2:265:12"
+                }
+              },
+              {
+                "ar": "ح",
+                "name": "Ḥa",
+                "sound": "ḥ",
+                "tip": "Nöqtəsiz. Şüşəni buğlayanda çıxan nəfəs kimi, boğazın ortasından deyilir.",
+                "word": {
+                  "ar": "حَقٌّ",
+                  "latin": "ḥaqqun",
+                  "az": "haqq",
+                  "q": "3:86:11"
+                }
+              },
+              {
+                "ar": "خ",
+                "name": "Xa",
+                "sound": "x",
+                "tip": "Nöqtə üstdə. Bizim \"x\" kimidir.",
+                "word": {
+                  "ar": "خَيْرٌ",
+                  "latin": "xayrun",
+                  "az": "xeyir, yaxşı",
+                  "q": "2:54:17"
+                }
+              }
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Nöqtəsi altda olan hansıdır?",
+            "a": "ج",
+            "wrong": ["ح", "خ"]
+          },
+          {
+            "q": "Hansı hərf bizim \"x\" kimi oxunur?",
+            "a": "خ",
+            "wrong": ["ح", "ج"]
+          }
+        ]
+      },
+      {
+        "id": "h3",
+        "title": "Sola birləşməyən hərflər",
+        "goal": "د ذ ر ز و",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Bu beş hərf özündən əvvəlki hərflə birləşir, sonrakı ilə birləşmir. Əlif də belədir. Yəni onlardan sonra sözdə kiçik boşluq görünür."
+          },
+          {
+            "t": "letters",
+            "letters": [
+              {
+                "ar": "د",
+                "name": "Dəl",
+                "sound": "d",
+                "tip": "Bucaq şəklindədir, sətrin üstündə durur.",
+                "word": {
+                  "ar": "دِينِ",
+                  "latin": "dīni",
+                  "az": "din",
+                  "q": "3:83:2"
+                }
+              },
+              {
+                "ar": "ذ",
+                "name": "Ẕəl",
+                "sound": "ẕ",
+                "tip": "Dəlin nöqtəlisi. Dilin ucu dişlərin arasında deyilən \"z\".",
+                "word": {
+                  "ar": "ذَٰلِكَ",
+                  "latin": "ẕālikə",
+                  "az": "o, həmin",
+                  "q": "2:2:1"
+                }
+              },
+              {
+                "ar": "ر",
+                "name": "Ra",
+                "sound": "r",
+                "tip": "Sətrin altına enir.",
+                "word": {
+                  "ar": "رَبِّ",
+                  "latin": "rabbi",
+                  "az": "Rəbb",
+                  "q": "1:2:3"
+                }
+              },
+              {
+                "ar": "ز",
+                "name": "Zəy",
+                "sound": "z",
+                "tip": "Ranın nöqtəlisi. Bizim \"z\" kimidir.",
+                "word": {
+                  "ar": "زَوْجَيْنِ",
+                  "latin": "zəvceyni",
+                  "az": "iki tay, cüt",
+                  "q": "11:40:12"
+                }
+              },
+              {
+                "ar": "و",
+                "name": "Vav",
+                "sound": "v, uzun ū",
+                "tip": "\"v\" səsi iki dodaqla deyilir, ingiliscədəki \"w\" kimi.",
+                "word": {
+                  "ar": "وَاحِدٌ",
+                  "latin": "vāḥidun",
+                  "az": "bir",
+                  "q": "2:163:3"
+                }
+              }
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Hansı hərf özündən sonrakı hərflə birləşmir?",
+            "a": "ر",
+            "wrong": ["ب", "س", "ن"]
+          },
+          {
+            "q": "Hansı hərf özündən sonrakı hərflə birləşmir?",
+            "a": "و",
+            "wrong": ["ل", "م", "ي"]
+          }
+        ]
+      },
+      {
+        "id": "h4",
+        "title": "Dişli hərflər və qalın səslər",
+        "goal": "س ش ص ض",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Sin və şinin üç dişi var. Sad və dadın isə uzunsov ilgəyi. Sad \"s\" səsinin, dad \"d\" səsinin qalın formasıdır: dilin arxası yuxarı qalxır, ağız dolu olur."
+          },
+          {
+            "t": "letters",
+            "letters": [
+              {
+                "ar": "س",
+                "name": "Sin",
+                "sound": "s",
+                "tip": "Üç diş, nöqtəsiz. İncə \"s\".",
+                "word": {
+                  "ar": "سَلَامٌ",
+                  "latin": "səlāmun",
+                  "az": "salam, sülh",
+                  "q": "6:54:7"
+                }
+              },
+              {
+                "ar": "ش",
+                "name": "Şin",
+                "sound": "ş",
+                "tip": "Üç diş, üç nöqtə.",
+                "word": {
+                  "ar": "شَيْءٍ",
+                  "latin": "şey'in",
+                  "az": "şey",
+                  "q": "2:20:24"
+                }
+              },
+              {
+                "ar": "ص",
+                "name": "Ṣad",
+                "sound": "ṣ (qalın s)",
+                "tip": "İlgək, nöqtəsiz.",
+                "word": {
+                  "ar": "صِرَاطَ",
+                  "latin": "ṣirāṭa",
+                  "az": "yol",
+                  "q": "1:7:1"
+                }
+              },
+              {
+                "ar": "ض",
+                "name": "Ḍad",
+                "sound": "ḍ (qalın d)",
+                "tip": "İlgək, bir nöqtə. Dilin yanı yuxarı dişlərə toxunur.",
+                "word": {
+                  "ar": "ضَلَّ",
+                  "latin": "ḍallə",
+                  "az": "azdı",
+                  "q": "2:108:16"
+                }
+              }
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Qalın \"s\" hansıdır?",
+            "a": "ص",
+            "wrong": ["س", "ش", "ض"]
+          },
+          {
+            "q": "Üç dişi və üç nöqtəsi olan hansıdır?",
+            "a": "ش",
+            "wrong": ["س", "ث", "ض"]
+          }
+        ]
+      },
+      {
+        "id": "h5",
+        "title": "Qalın və boğaz səsləri",
+        "goal": "ط ظ ع غ",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Ṭa və ẓa da qalın səslərdir. Ayn Azərbaycan dilində olmayan səsdir: boğazın ortası yüngülcə sıxılır. Onu dinləyib təkrarlamaq ən yaxşı yoldur."
+          },
+          {
+            "t": "letters",
+            "letters": [
+              {
+                "ar": "ط",
+                "name": "Ṭa",
+                "sound": "ṭ (qalın t)",
+                "tip": "İlgəyin üstündə dik xətt, nöqtəsiz.",
+                "word": {
+                  "ar": "طَعَامُ",
+                  "latin": "ṭaʿāmu",
+                  "az": "yemək",
+                  "q": "2:184:18"
+                }
+              },
+              {
+                "ar": "ظ",
+                "name": "Ẓa",
+                "sound": "ẓ (qalın ẕ)",
+                "tip": "Ṭanın nöqtəlisi.",
+                "word": {
+                  "ar": "ظُلُمَاتٍ",
+                  "latin": "ẓulumātin",
+                  "az": "qaranlıqlar",
+                  "q": "2:17:15"
+                }
+              },
+              {
+                "ar": "ع",
+                "name": "ʿAyn",
+                "sound": "ʿ",
+                "tip": "Boğazın ortasından deyilir.",
+                "word": {
+                  "ar": "عَلِيمٌ",
+                  "latin": "ʿalīmun",
+                  "az": "çox bilən",
+                  "q": "2:29:19"
+                }
+              },
+              {
+                "ar": "غ",
+                "name": "Ğayn",
+                "sound": "ğ",
+                "tip": "Aynın nöqtəlisi. Bizim \"ğ\" kimidir.",
+                "word": {
+                  "ar": "غَفُورٌ",
+                  "latin": "ğafūrun",
+                  "az": "bağışlayan",
+                  "q": "2:173:24"
+                }
+              }
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Boğazın ortasından deyilən hansıdır?",
+            "a": "ع",
+            "wrong": ["غ", "ط", "ظ"]
+          },
+          {
+            "q": "Bizim \"ğ\" kimi oxunan hansıdır?",
+            "a": "غ",
+            "wrong": ["ع", "خ", "ق"]
+          }
+        ]
+      },
+      {
+        "id": "h6",
+        "title": "Fə, Qaf, Kəf, Ləm",
+        "goal": "ف ق ك ل",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Fə ilə qafı nöqtələrindən tanıyırıq: fədə bir, qafda iki nöqtə var. Qaf dilin ən dibindən deyilən dərin səsdir, bizim \"q\" kimi deyil, daha kardır."
+          },
+          {
+            "t": "letters",
+            "letters": [
+              {
+                "ar": "ف",
+                "name": "Fə",
+                "sound": "f",
+                "tip": "Bir nöqtə üstdə.",
+                "word": {
+                  "ar": "فَضْلُ",
+                  "latin": "fəḍlu",
+                  "az": "lütf",
+                  "q": "2:64:7"
+                }
+              },
+              {
+                "ar": "ق",
+                "name": "Qaf",
+                "sound": "q (dərin, kar)",
+                "tip": "İki nöqtə üstdə.",
+                "word": {
+                  "ar": "قُلْ",
+                  "latin": "qul",
+                  "az": "de!",
+                  "q": "2:80:8"
+                }
+              },
+              {
+                "ar": "ك",
+                "name": "Kəf",
+                "sound": "k",
+                "tip": "Sonda içində kiçik işarə olur.",
+                "word": {
+                  "ar": "كِتَابٌ",
+                  "latin": "kitābun",
+                  "az": "kitab",
+                  "q": "2:89:3"
+                }
+              },
+              {
+                "ar": "ل",
+                "name": "Ləm",
+                "sound": "l",
+                "tip": "Əlifə oxşayır, amma aşağıda qarmağı var.",
+                "word": {
+                  "ar": "لَيْلَةُ",
+                  "latin": "leylətu",
+                  "az": "gecə",
+                  "q": "97:2:4"
+                }
+              }
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Fədə neçə nöqtə var?",
+            "a": "Bir",
+            "wrong": ["İki", "Üç", "Heç biri"]
+          },
+          {
+            "q": "Dilin dibindən deyilən dərin səs hansıdır?",
+            "a": "ق",
+            "wrong": ["ك", "ف", "ل"]
+          }
+        ]
+      },
+      {
+        "id": "h7",
+        "title": "Mim, Hə, Həmzə və xüsusi işarələr",
+        "goal": "م ه ء ة ى",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Son iki hərf mim və hədir. Bundan başqa üç işarə də var: həmzə, tə mərbuta və əlif məqsurə. Onlar 28 hərfə ayrıca daxil edilmir, amma Quranda onlara hər sətirdə rast gəlinir."
+          },
+          {
+            "t": "letters",
+            "letters": [
+              {
+                "ar": "م",
+                "name": "Mim",
+                "sound": "m",
+                "tip": "Kiçik dairə.",
+                "word": {
+                  "ar": "مُؤْمِنٌ",
+                  "latin": "mu'minun",
+                  "az": "mömin",
+                  "q": "4:92:30"
+                }
+              },
+              {
+                "ar": "ه",
+                "name": "Hə",
+                "sound": "h",
+                "tip": "Yüngül \"h\". Şəkli sözdəki yerinə görə çox dəyişir.",
+                "word": {
+                  "ar": "هُوَ",
+                  "latin": "huvə",
+                  "az": "O",
+                  "q": "2:29:1"
+                }
+              },
+              {
+                "ar": "ء",
+                "name": "Həmzə",
+                "sound": "' (kəsik)",
+                "tip": "Səsin qısaca kəsilməsi. Tək, yaxud أ إ ؤ ئ şəklində yazılır.",
+                "word": {
+                  "ar": "مَاءً",
+                  "latin": "mā'ən",
+                  "az": "su",
+                  "q": "2:22:11"
+                }
+              },
+              {
+                "ar": "ة",
+                "name": "Tə mərbuta",
+                "sound": "t / h",
+                "tip": "Yalnız söz sonunda. Davam edəndə \"t\", dayananda \"h\" oxunur.",
+                "word": {
+                  "ar": "رَحْمَةً",
+                  "latin": "raḥmətən",
+                  "az": "mərhəmət",
+                  "q": "3:8:12"
+                }
+              },
+              {
+                "ar": "ى",
+                "name": "Əlif məqsurə",
+                "sound": "ā",
+                "tip": "Yəyə oxşayır, amma nöqtəsizdir və uzun \"ā\" oxunur.",
+                "word": {
+                  "ar": "عَلَىٰ",
+                  "latin": "ʿalā",
+                  "az": "üzərində",
+                  "q": "2:5:2"
+                }
+              }
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "q": "ة harada yazılır?",
+            "a": "Yalnız söz sonunda",
+            "wrong": ["Yalnız söz əvvəlində", "Hər yerdə"]
+          },
+          {
+            "q": "ة üzərində dayananda necə oxunur?",
+            "a": "h",
+            "wrong": ["t", "n"]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxu",
+    "title": "Oxumaq",
+    "about": "Hərəkələri öyrənin və ilk Quran sözlərini özünüz oxuyun.",
+    "lessons": [
+      {
+        "id": "o1",
+        "title": "Hərflər necə birləşir",
+        "goal": "Dörd forma",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Hər hərfin dörd forması ola bilər: ayrı, söz başında, ortada və sonda. Çox hərfdə əsas hissə və nöqtələr dəyişmir, yalnız \"quyruq\" itir. Ən çox dəyişənlər ه, ع və ك hərfləridir. Altı hərf (ا د ذ ر ز و) özündən sonrakı ilə birləşmir."
+          },
+          {
+            "t": "forms",
+            "letters": [
+              "ب",
+              "ج",
+              "س",
+              "ص",
+              "ط",
+              "ع",
+              "ف",
+              "ق",
+              "ك",
+              "ل",
+              "م",
+              "ن",
+              "ه",
+              "ي",
+              "د",
+              "ر",
+              "و"
+            ]
+          },
+          {
+            "t": "items",
+            "title": "Birləşmiş sözlər",
+            "items": [
+              {
+                "ar": "كُتِبَ",
+                "latin": "kutibə",
+                "az": "yazıldı",
+                "q": "2:178:4"
+              },
+              {
+                "ar": "نَعْبُدُ",
+                "latin": "nəʿbudu",
+                "az": "ibadət edirik",
+                "q": "1:5:2"
+              },
+              {
+                "ar": "مَلِكِ",
+                "latin": "məliki",
+                "az": "hökmdar",
+                "q": "114:2:1"
+              }
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Hansı hərf سـ şəklinin ayrı yazılışıdır?",
+            "a": "س",
+            "wrong": ["ص", "ش", "ي"]
+          },
+          {
+            "q": "Bu, hansı hərfin söz ortasındakı formasıdır?",
+            "ar": "ـعـ",
+            "a": "ع",
+            "wrong": ["ف", "م", "ه"]
+          },
+          {
+            "q": "Bu, hansı hərfin söz əvvəlindəki formasıdır?",
+            "ar": "هـ",
+            "a": "ه",
+            "wrong": ["م", "ع", "ك"]
+          }
+        ]
+      },
+      {
+        "id": "o2",
+        "title": "Hərəkələr: ə, i, u",
+        "goal": "Fətha, kəsrə, zəmmə",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Qısa saitlər hərfin üstündə və altında kiçik işarə ilə yazılır. Fətha (üstdə xətt) \"ə\" kimi oxunur. Qalın və dərin səslərdən (ص ض ط ظ ق خ غ ر), habelə ع və ح hərflərindən sonra \"a\"ya yaxınlaşır. Kəsrə (altda xətt) \"i\", zəmmə (üstdə kiçik vav) \"u\" səsidir."
+          },
+          {
+            "t": "syllables",
+            "title": "Hərf + hərəkə",
+            "items": [
+              {
+                "ar": "بَ",
+                "latin": "bə"
+              },
+              {
+                "ar": "بِ",
+                "latin": "bi"
+              },
+              {
+                "ar": "بُ",
+                "latin": "bu"
+              },
+              {
+                "ar": "تَ",
+                "latin": "tə"
+              },
+              {
+                "ar": "تِ",
+                "latin": "ti"
+              },
+              {
+                "ar": "تُ",
+                "latin": "tu"
+              },
+              {
+                "ar": "قَ",
+                "latin": "qa"
+              },
+              {
+                "ar": "قِ",
+                "latin": "qi"
+              },
+              {
+                "ar": "قُ",
+                "latin": "qu"
+              },
+              {
+                "ar": "سَ",
+                "latin": "sə"
+              },
+              {
+                "ar": "سِ",
+                "latin": "si"
+              },
+              {
+                "ar": "سُ",
+                "latin": "su"
+              }
+            ]
+          },
+          {
+            "t": "items",
+            "title": "Yalnız hərəkəli sözlər",
+            "items": [
+              {
+                "ar": "خَلَقَ",
+                "latin": "xaləqa",
+                "az": "yaratdı",
+                "q": "2:29:3"
+              },
+              {
+                "ar": "جَعَلَ",
+                "latin": "cəʿalə",
+                "az": "etdi, qoydu",
+                "q": "2:22:2"
+              },
+              {
+                "ar": "خُلِقَ",
+                "latin": "xuliqa",
+                "az": "yaradıldı",
+                "q": "21:37:1"
+              },
+              {
+                "ar": "كَتَبَ",
+                "latin": "kətəbə",
+                "az": "yazdı",
+                "q": "2:187:28"
+              },
+              {
+                "ar": "مَعَ",
+                "latin": "məʿa",
+                "az": "ilə birlikdə",
+                "q": "2:43:6"
+              }
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Fətha hansıdır?",
+            "a": "بَ",
+            "wrong": ["بِ", "بُ"]
+          },
+          {
+            "q": "Kəsrə harada yazılır?",
+            "a": "Hərfin altında",
+            "wrong": ["Hərfin üstündə", "Hərfin yanında"]
+          },
+          {
+            "q": "Bu heca necə oxunur?",
+            "ar": "مُ",
+            "a": "mu",
+            "wrong": ["mə", "mi"]
+          },
+          {
+            "q": "Bu heca necə oxunur?",
+            "ar": "نِ",
+            "a": "ni",
+            "wrong": ["nə", "nu"]
+          }
+        ]
+      },
+      {
+        "id": "o3",
+        "title": "Uzun səslər (mədd)",
+        "goal": "ā ī ū",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Fəthadan sonra əlif gələndə \"ā\", kəsrədən sonra yə gələndə \"ī\", zəmmədən sonra vav gələndə \"ū\" uzanır. Uzun səs qısadan iki dəfə uzun deyilir. Uzunluq mənanı dəyişə bilər, ona görə tələsməyin."
+          },
+          {
+            "t": "syllables",
+            "title": "Qısa və uzun",
+            "items": [
+              {
+                "ar": "بَ",
+                "latin": "bə"
+              },
+              {
+                "ar": "بَا",
+                "latin": "bā"
+              },
+              {
+                "ar": "بِ",
+                "latin": "bi"
+              },
+              {
+                "ar": "بِي",
+                "latin": "bī"
+              },
+              {
+                "ar": "بُ",
+                "latin": "bu"
+              },
+              {
+                "ar": "بُو",
+                "latin": "bū"
+              }
+            ]
+          },
+          {
+            "t": "items",
+            "title": "Quran sözləri",
+            "items": [
+              {
+                "ar": "قَالَ",
+                "latin": "qālə",
+                "az": "dedi",
+                "q": "2:30:2"
+              },
+              {
+                "ar": "قِيلَ",
+                "latin": "qīlə",
+                "az": "söyləndi",
+                "q": "2:11:2"
+              },
+              {
+                "ar": "يَقُولُ",
+                "latin": "yəqūlu",
+                "az": "deyir",
+                "q": "2:8:4"
+              },
+              {
+                "ar": "دِينِ",
+                "latin": "dīni",
+                "az": "din",
+                "q": "3:83:2"
+              },
+              {
+                "ar": "نُورٌ",
+                "latin": "nūrun",
+                "az": "nur, işıq",
+                "q": "5:15:21"
+              },
+              {
+                "ar": "كَانَ",
+                "latin": "kānə",
+                "az": "idi",
+                "q": "2:75:6"
+              }
+            ]
+          },
+          {
+            "t": "text",
+            "text": "Bəzən uzun \"ā\" əlif yazılmadan, hərfin üstündə kiçik əliflə göstərilir: ذَٰلِكَ (ẕālikə). آ isə həmzə ilə uzun \"ā\"nın birlikdə yazılışıdır: آمَنَ (āmənə). Mushafda başqa hərflərin üstündəki dalğalı işarə (~) səsin daha çox uzadıldığını göstərir."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "\"ū\" səsini uzadan hansı hərfdir?",
+            "a": "و",
+            "wrong": ["ا", "ي"]
+          },
+          {
+            "q": "\"ī\" səsini uzadan hansı hərfdir?",
+            "a": "ي",
+            "wrong": ["و", "ا"]
+          },
+          {
+            "q": "Bu heca necə oxunur?",
+            "ar": "نُو",
+            "a": "nū",
+            "wrong": ["nu", "nī"]
+          }
+        ]
+      },
+      {
+        "id": "o4",
+        "title": "Sukun",
+        "goal": "Saitsiz hərf",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Hərfin üstündəki kiçik dairə sukundur. Bu hərfdən sonra sait yoxdur: hərf əvvəlki hecaya qoşulur. Məsələn مِنْ \"min\". Mushafda nunun sukunu bəzən yazılmır (مِن): onda nunun səsi növbəti hərfə qarışır."
+          },
+          {
+            "t": "syllables",
+            "title": "Qapalı hecalar",
+            "items": [
+              {
+                "ar": "بَلْ",
+                "latin": "bəl"
+              },
+              {
+                "ar": "قُلْ",
+                "latin": "qul"
+              },
+              {
+                "ar": "مِنْ",
+                "latin": "min"
+              },
+              {
+                "ar": "هُمْ",
+                "latin": "hum"
+              },
+              {
+                "ar": "قَدْ",
+                "latin": "qad"
+              }
+            ]
+          },
+          {
+            "t": "items",
+            "title": "Quran sözləri",
+            "items": [
+              {
+                "ar": "قُلْ",
+                "latin": "qul",
+                "az": "de!",
+                "q": "2:80:8"
+              },
+              {
+                "ar": "مِنْ",
+                "latin": "min",
+                "az": "-dan, -dən",
+                "q": "2:74:30"
+              },
+              {
+                "ar": "الْحَمْدُ",
+                "latin": "əl-ḥamdu",
+                "az": "həmd, tərif",
+                "q": "1:2:1"
+              },
+              {
+                "ar": "يَعْلَمُ",
+                "latin": "yəʿləmu",
+                "az": "bilir",
+                "q": "2:77:5"
+              },
+              {
+                "ar": "بَيْتٍ",
+                "latin": "beytin",
+                "az": "ev",
+                "q": "3:96:3"
+              },
+              {
+                "ar": "يَوْمِ",
+                "latin": "yəvmi",
+                "az": "gün",
+                "q": "1:4:2"
+              }
+            ]
+          },
+          {
+            "t": "text",
+            "text": "Fəthadan sonra sukunlu yə \"ey\", sukunlu vav \"əv\" kimi oxunur: بَيْتٍ beytin, يَوْمِ yəvmi."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Sukun nəyi göstərir?",
+            "a": "Hərfdən sonra sait yoxdur",
+            "wrong": ["Hərf iki dəfə deyilir", "Səs uzanır"]
+          },
+          {
+            "q": "Bu söz necə oxunur?",
+            "ar": "كُنْ",
+            "a": "kun",
+            "wrong": ["kunu", "kūn"]
+          }
+        ]
+      },
+      {
+        "id": "o5",
+        "title": "Şəddə",
+        "goal": "Qoşa səs",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Şəddə ( ّ ) hərfin iki dəfə deyildiyini göstərir: birincisi əvvəlki hecanı bağlayır, ikincisi yenisini açır. رَبِّ = rab + bi."
+          },
+          {
+            "t": "items",
+            "title": "Quran sözləri",
+            "items": [
+              {
+                "ar": "رَبِّ",
+                "latin": "rabbi",
+                "az": "Rəbb",
+                "q": "1:2:3"
+              },
+              {
+                "ar": "ثُمَّ",
+                "latin": "s̱ummə",
+                "az": "sonra",
+                "q": "2:28:7"
+              },
+              {
+                "ar": "إِنَّ",
+                "latin": "innə",
+                "az": "həqiqətən",
+                "q": "2:6:1"
+              },
+              {
+                "ar": "كُلِّ",
+                "latin": "kulli",
+                "az": "hər, bütün",
+                "q": "2:20:23"
+              },
+              {
+                "ar": "مُحَمَّدٌ",
+                "latin": "muḥammədun",
+                "az": "Məhəmməd",
+                "q": "3:144:2"
+              },
+              {
+                "ar": "حَتَّىٰ",
+                "latin": "ḥattā",
+                "az": "-a qədər",
+                "q": "2:55:7"
+              }
+            ]
+          },
+          {
+            "t": "text",
+            "text": "Şəddəli nun və mim burundan, bir az uzadılaraq oxunur. Buna ğunnə deyilir: إِنَّ, ثُمَّ."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Şəddə nəyi bildirir?",
+            "a": "Hərf iki dəfə deyilir",
+            "wrong": ["Sait yoxdur", "Səs qısalır"]
+          },
+          {
+            "q": "Bu söz necə oxunur?",
+            "ar": "إِنَّ",
+            "a": "innə",
+            "wrong": ["inə", "īnə"]
+          }
+        ]
+      },
+      {
+        "id": "o6",
+        "title": "Tənvin",
+        "goal": "-un, -ən, -in",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Sözün sonunda hərəkə ikiləşəndə axırına \"n\" səsi əlavə olunur: ـٌ \"un\", ـً \"ən\", ـٍ \"in\". Buna tənvin deyilir. Adətən söz qeyri-müəyyən olanda (\"bir kitab\", \"hansısa ev\") işlənir."
+          },
+          {
+            "t": "syllables",
+            "title": "Üç tənvin",
+            "items": [
+              {
+                "ar": "بٌ",
+                "latin": "bun"
+              },
+              {
+                "ar": "بًا",
+                "latin": "bən"
+              },
+              {
+                "ar": "بٍ",
+                "latin": "bin"
+              }
+            ]
+          },
+          {
+            "t": "items",
+            "title": "Quran sözləri",
+            "items": [
+              {
+                "ar": "أَحَدٌ",
+                "latin": "əḥadun",
+                "az": "bir, tək",
+                "q": "3:73:14"
+              },
+              {
+                "ar": "كِتَابٌ",
+                "latin": "kitābun",
+                "az": "bir kitab",
+                "q": "2:89:3"
+              },
+              {
+                "ar": "عَلِيمًا",
+                "latin": "ʿalīmən",
+                "az": "bilən",
+                "q": "4:11:70"
+              },
+              {
+                "ar": "شَيْءٍ",
+                "latin": "şey'in",
+                "az": "bir şey",
+                "q": "2:20:24"
+              },
+              {
+                "ar": "أَبَدًا",
+                "latin": "əbədən",
+                "az": "əbədi, heç vaxt",
+                "q": "2:95:3"
+              }
+            ]
+          },
+          {
+            "t": "text",
+            "text": "Dayananda \"un\" və \"in\" deyilmir: أَحَدٌ üzərində dayananda \"əḥad\" oxunur. \"ən\" isə uzun \"ā\" olur: أَبَدًا → \"əbədā\". Sonu ة olan sözlər istisnadır: رَحْمَةً → \"raḥməh\"."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Hansı tənvin \"un\" oxunur?",
+            "a": "ـٌ",
+            "wrong": ["ـً", "ـٍ"]
+          },
+          {
+            "q": "أَحَدٌ üzərində dayananda necə oxunur?",
+            "a": "əḥad",
+            "wrong": ["əḥadun", "əḥadu"]
+          }
+        ]
+      },
+      {
+        "id": "o7",
+        "title": "Əl- artikli: günəş və ay hərfləri",
+        "goal": "əl-Qamər, əş-Şəms",
+        "steps": [
+          {
+            "t": "text",
+            "text": "ال (əl-) sözü müəyyən edir. Ay hərflərindən əvvəl \"l\" oxunur: الْقَمَرُ əl-qaməru. Günəş hərflərindən əvvəl \"l\" oxunmur, növbəti hərf qoşalaşır: الشَّمْسُ əş-şəmsu. İpucu: ləmin üstündə sukun varsa, oxunur; sonrakı hərfdə şəddə varsa, oxunmur."
+          },
+          {
+            "t": "items",
+            "title": "Ay hərfləri: \"l\" oxunur",
+            "items": [
+              {
+                "ar": "الْقَمَرُ",
+                "latin": "əl-qaməru",
+                "az": "ay",
+                "q": "54:1:4"
+              },
+              {
+                "ar": "الْكِتَابُ",
+                "latin": "əl-kitābu",
+                "az": "kitab",
+                "q": "2:2:2"
+              },
+              {
+                "ar": "الْجَنَّةَ",
+                "latin": "əl-cənnətə",
+                "az": "cənnət",
+                "q": "2:35:6"
+              },
+              {
+                "ar": "الْحَقُّ",
+                "latin": "əl-ḥaqqu",
+                "az": "haqq",
+                "q": "2:26:17"
+              }
+            ]
+          },
+          {
+            "t": "items",
+            "title": "Günəş hərfləri: \"l\" oxunmur",
+            "items": [
+              {
+                "ar": "الشَّمْسُ",
+                "latin": "əş-şəmsu",
+                "az": "günəş",
+                "q": "36:40:2"
+              },
+              {
+                "ar": "النَّاسِ",
+                "latin": "ən-nāsi",
+                "az": "insanlar",
+                "q": "2:8:2"
+              },
+              {
+                "ar": "الرَّحِيمِ",
+                "latin": "ər-raḥīmi",
+                "az": "çox rəhmli",
+                "q": "1:1:4"
+              },
+              {
+                "ar": "السَّمَاءِ",
+                "latin": "əs-səmā'i",
+                "az": "göy",
+                "q": "2:19:4"
+              },
+              {
+                "ar": "الدِّينِ",
+                "latin": "əd-dīni",
+                "az": "din, haqq-hesab",
+                "q": "1:4:3"
+              }
+            ]
+          },
+          {
+            "t": "text",
+            "text": "Günəş hərfləri: ت ث د ذ ر ز س ش ص ض ط ظ ل ن. Qalan 14 hərf ay hərfləridir."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Hansı sözdə \"l\" oxunmur?",
+            "a": "الشَّمْسُ",
+            "wrong": ["الْقَمَرُ", "الْكِتَابُ"]
+          },
+          {
+            "q": "Hansı sözdə \"l\" oxunur?",
+            "a": "الْحَقُّ",
+            "wrong": ["النَّاسِ", "الرَّحِيمِ"]
+          },
+          {
+            "q": "النَّاسِ necə oxunur?",
+            "a": "ən-nāsi",
+            "wrong": ["əl-nāsi", "ə-nāsi"]
+          }
+        ]
+      },
+      {
+        "id": "o8",
+        "title": "Sözlərin birləşməsi və dayanma",
+        "goal": "Vəsl və vəqf",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Sözün əvvəlindəki əl- davam edəndə öz \"ə\" səsini itirir: بِسْمِ اللَّهِ \"bismi-llāhi\". Ayənin sonunda dayananda isə son hərəkə oxunmur: الْعَالَمِينَ → \"əl-ʿāləmīn\"."
+          },
+          {
+            "t": "items",
+            "title": "Birlikdə oxuyun",
+            "items": [
+              {
+                "ar": "بِسْمِ اللَّهِ",
+                "latin": "bismi-llāhi",
+                "az": "Allahın adı ilə",
+                "q": "1:1:1-2"
+              },
+              {
+                "ar": "رَبِّ الْعَالَمِينَ",
+                "latin": "rabbi-l-ʿāləmīnə",
+                "az": "aləmlərin Rəbbi",
+                "q": "1:2:3-4"
+              },
+              {
+                "ar": "يَوْمِ الدِّينِ",
+                "latin": "yəvmi-d-dīni",
+                "az": "haqq-hesab günü",
+                "q": "1:4:2-3"
+              }
+            ]
+          },
+          {
+            "t": "text",
+            "text": "Mushafda dayanma işarələri var: مـ mütləq dayan, لا dayanma, ج dayanmaq da, davam etmək də olar, قلى dayanmaq daha yaxşıdır, صلى davam etmək daha yaxşıdır."
+          },
+          {
+            "t": "text",
+            "text": "\"Allah\" sözündə ləm fətha və zəmmədən sonra qalın (Allāh), kəsrədən sonra incə (lillāh, billāh) oxunur."
+          },
+          {
+            "t": "text",
+            "text": "Bəzi sözlər də hərəkəsiz əliflə başlayır. Oxumağa ondan başlayanda \"i\" və ya \"u\" deyilir: اهْدِنَا \"ihdinā\", اعْبُدُوا \"uʿbudū\". Əvvəlki sözdən davam edəndə bu səs düşür."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "الْعَالَمِينَ üzərində dayananda necə oxunur?",
+            "a": "əl-ʿāləmīn",
+            "wrong": ["əl-ʿāləmīnə", "əl-ʿāləmī"]
+          },
+          {
+            "q": "ج dayanma işarəsi nə deməkdir?",
+            "a": "Dayanmaq da, davam etmək də olar",
+            "wrong": ["Mütləq dayan", "Dayanma"]
+          }
+        ]
+      },
+      {
+        "id": "o9",
+        "title": "Oxu məşqi",
+        "goal": "Özünüz oxuyun",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Əvvəlcə sözü özünüz oxuyun, sonra dinləyib yoxlayın. Çətinlik çəkdiyiniz sözü bir neçə dəfə təkrarlayın."
+          },
+          {
+            "t": "items",
+            "title": "Qısa sözlər",
+            "items": [
+              {
+                "ar": "هُوَ",
+                "latin": "huvə",
+                "az": "O",
+                "q": "2:29:1"
+              },
+              {
+                "ar": "لَكُمْ",
+                "latin": "ləkum",
+                "az": "sizin üçün",
+                "q": "2:58:17"
+              },
+              {
+                "ar": "عَلَيْهِمْ",
+                "latin": "ʿaleyhim",
+                "az": "onlara, onların üzərinə",
+                "q": "1:7:4"
+              },
+              {
+                "ar": "أَنْتَ",
+                "latin": "əntə",
+                "az": "sən",
+                "q": "2:32:10"
+              },
+              {
+                "ar": "نَحْنُ",
+                "latin": "nəḥnu",
+                "az": "biz",
+                "q": "2:11:10"
+              }
+            ]
+          },
+          {
+            "t": "items",
+            "title": "Uzun sözlər",
+            "items": [
+              {
+                "ar": "الْمُسْتَقِيمَ",
+                "latin": "əl-mustəqīmə",
+                "az": "doğru, düz",
+                "q": "1:6:3"
+              },
+              {
+                "ar": "نَسْتَعِينُ",
+                "latin": "nəstəʿīnu",
+                "az": "kömək istəyirik",
+                "q": "1:5:4"
+              },
+              {
+                "ar": "الصَّالِحَاتِ",
+                "latin": "əṣ-ṣāliḥāti",
+                "az": "yaxşı işlər",
+                "q": "2:25:5"
+              },
+              {
+                "ar": "يُؤْمِنُونَ",
+                "latin": "yu'minūnə",
+                "az": "iman gətirirlər",
+                "q": "2:3:2"
+              },
+              {
+                "ar": "الْمُؤْمِنِينَ",
+                "latin": "əl-mu'minīnə",
+                "az": "möminlər",
+                "q": "2:223:16"
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      }
+    ]
+  },
+  {
+    "id": "sozler",
+    "title": "Quran sözləri",
+    "about": "Quranda tez-tez rast gələn sözlər, mövzu-mövzu.",
+    "lessons": [
+      {
+        "id": "s1",
+        "title": "Allahın adları",
+        "goal": "11 söz",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Bu adlar ayələrin sonunda çox təkrarlanır. Onları tanıyanda ayənin sonunu dərhal başa düşürsünüz."
+          },
+          {
+            "t": "items",
+            "title": "Adlar",
+            "items": [
+              {
+                "ar": "اللَّهُ",
+                "latin": "Allāhu",
+                "az": "Allah",
+                "q": "2:7:2"
+              },
+              {
+                "ar": "رَبِّ",
+                "latin": "rabbi",
+                "az": "Rəbb",
+                "q": "1:2:3"
+              },
+              {
+                "ar": "الرَّحْمَٰنِ",
+                "latin": "ər-raḥmāni",
+                "az": "Mərhəməti geniş",
+                "q": "1:1:3"
+              },
+              {
+                "ar": "الرَّحِيمِ",
+                "latin": "ər-raḥīmi",
+                "az": "Çox rəhmli",
+                "q": "1:1:4"
+              },
+              {
+                "ar": "الْمَلِكُ",
+                "latin": "əl-məliku",
+                "az": "Hökmdar",
+                "q": "59:23:8"
+              },
+              {
+                "ar": "الْعَزِيزُ",
+                "latin": "əl-ʿazīzu",
+                "az": "Yenilməz qüvvət sahibi",
+                "q": "2:129:15"
+              },
+              {
+                "ar": "الْحَكِيمُ",
+                "latin": "əl-ḥakīmu",
+                "az": "Hikmət sahibi",
+                "q": "2:32:12"
+              },
+              {
+                "ar": "الْغَفُورُ",
+                "latin": "əl-ğafūru",
+                "az": "Çox bağışlayan",
+                "q": "10:107:23"
+              },
+              {
+                "ar": "السَّمِيعُ",
+                "latin": "əs-səmīʿu",
+                "az": "Hər şeyi eşidən",
+                "q": "2:127:13"
+              },
+              {
+                "ar": "الْعَلِيمُ",
+                "latin": "əl-ʿalīmu",
+                "az": "Hər şeyi bilən",
+                "q": "2:32:11"
+              },
+              {
+                "ar": "الْبَصِيرُ",
+                "latin": "əl-bəṣīru",
+                "az": "Hər şeyi görən",
+                "q": "17:1:21"
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "s2",
+        "title": "Yer və istiqamət sözləri",
+        "goal": "-da, -dan, -a",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Bu kiçik sözlərə ön qoşma deyilir. Onlar Azərbaycan dilindəki -da, -dan, -a şəkilçilərini əvəz edir, amma isimdən əvvəl gəlir."
+          },
+          {
+            "t": "items",
+            "title": "Ön qoşmalar",
+            "items": [
+              {
+                "ar": "فِي",
+                "latin": "fī",
+                "az": "-da, içində",
+                "q": "2:10:1"
+              },
+              {
+                "ar": "مِنْ",
+                "latin": "min",
+                "az": "-dan",
+                "q": "2:74:30"
+              },
+              {
+                "ar": "إِلَىٰ",
+                "latin": "ilā",
+                "az": "-a tərəf",
+                "q": "2:14:9"
+              },
+              {
+                "ar": "عَلَىٰ",
+                "latin": "ʿalā",
+                "az": "üzərində",
+                "q": "2:5:2"
+              },
+              {
+                "ar": "عَنْ",
+                "latin": "ʿan",
+                "az": "haqqında, -dan uzaq",
+                "q": "2:119:8"
+              },
+              {
+                "ar": "مَعَ",
+                "latin": "məʿa",
+                "az": "ilə birlikdə",
+                "q": "2:43:6"
+              },
+              {
+                "ar": "بَيْنَ",
+                "latin": "beynə",
+                "az": "arasında",
+                "q": "2:66:4"
+              },
+              {
+                "ar": "عِنْدَ",
+                "latin": "ʿində",
+                "az": "yanında",
+                "q": "2:54:19"
+              },
+              {
+                "ar": "فَوْقَ",
+                "latin": "fəvqa",
+                "az": "üstündə",
+                "q": "3:55:16"
+              },
+              {
+                "ar": "تَحْتَ",
+                "latin": "təḥtə",
+                "az": "altında",
+                "q": "20:6:11"
+              },
+              {
+                "ar": "قَبْلِ",
+                "latin": "qabli",
+                "az": "əvvəl",
+                "q": "2:237:4"
+              },
+              {
+                "ar": "بَعْدِ",
+                "latin": "bəʿdi",
+                "az": "sonra",
+                "q": "2:27:6"
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "s3",
+        "title": "Bağlayıcı sözlər",
+        "goal": "və, sonra, əgər",
+        "steps": [
+          {
+            "t": "text",
+            "text": "\"Və\" (وَ) və \"beləliklə, onda\" (فَ) tək hərfdir və növbəti sözə bitişik yazılır: وَالْقَمَرُ (və ay)."
+          },
+          {
+            "t": "items",
+            "title": "Sözlər",
+            "items": [
+              {
+                "ar": "ثُمَّ",
+                "latin": "s̱ummə",
+                "az": "sonra",
+                "q": "2:28:7"
+              },
+              {
+                "ar": "أَوْ",
+                "latin": "əv",
+                "az": "yaxud",
+                "q": "2:19:1"
+              },
+              {
+                "ar": "إِنَّ",
+                "latin": "innə",
+                "az": "həqiqətən",
+                "q": "2:6:1"
+              },
+              {
+                "ar": "إِنْ",
+                "latin": "in",
+                "az": "əgər",
+                "q": "2:228:27"
+              },
+              {
+                "ar": "لَوْ",
+                "latin": "ləv",
+                "az": "kaş, əgər olsaydı",
+                "q": "2:96:11"
+              },
+              {
+                "ar": "إِذَا",
+                "latin": "iẕā",
+                "az": "-anda, nə vaxt ki",
+                "q": "2:156:2"
+              },
+              {
+                "ar": "قَدْ",
+                "latin": "qad",
+                "az": "artıq",
+                "q": "2:60:14"
+              },
+              {
+                "ar": "بَلْ",
+                "latin": "bəl",
+                "az": "əksinə",
+                "q": "2:100:7"
+              },
+              {
+                "ar": "إِلَّا",
+                "latin": "illā",
+                "az": "yalnız, başqa",
+                "q": "2:9:7"
+              },
+              {
+                "ar": "لَا",
+                "latin": "lā",
+                "az": "yox, deyil",
+                "q": "2:2:3"
+              },
+              {
+                "ar": "حَتَّىٰ",
+                "latin": "ḥattā",
+                "az": "-a qədər",
+                "q": "2:55:7"
+              },
+              {
+                "ar": "كُلِّ",
+                "latin": "kulli",
+                "az": "hər, bütün",
+                "q": "2:20:23"
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "s4",
+        "title": "Mən, sən, o",
+        "goal": "Əvəzliklər",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Ərəbcə \"o\" kişi və qadın üçün fərqlidir. Quranda Allah haqqında هُوَ işlənir. أَنَا sonundakı əlif davam edəndə uzadılmır: \"ənə\"."
+          },
+          {
+            "t": "items",
+            "title": "Əvəzliklər",
+            "items": [
+              {
+                "ar": "أَنَا",
+                "latin": "ənə",
+                "az": "mən",
+                "q": "2:258:21"
+              },
+              {
+                "ar": "أَنْتَ",
+                "latin": "əntə",
+                "az": "sən (kişi)",
+                "q": "2:32:10"
+              },
+              {
+                "ar": "هُوَ",
+                "latin": "huvə",
+                "az": "o (kişi cinsi)",
+                "q": "2:29:1"
+              },
+              {
+                "ar": "هِيَ",
+                "latin": "hiyə",
+                "az": "o (qadın cinsi)",
+                "q": "2:68:8"
+              },
+              {
+                "ar": "نَحْنُ",
+                "latin": "nəḥnu",
+                "az": "biz",
+                "q": "2:11:10"
+              },
+              {
+                "ar": "أَنْتُمْ",
+                "latin": "əntum",
+                "az": "siz",
+                "q": "2:85:2"
+              },
+              {
+                "ar": "هُمْ",
+                "latin": "hum",
+                "az": "onlar",
+                "q": "2:4:11"
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "s5",
+        "title": "Bu, o, həmin ki",
+        "goal": "İşarə sözləri",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Yaxındakı üçün \"bu\", uzaqdakı üçün \"o\" işlənir. الَّذِي \"o kəs ki\" deməkdir və iki cümləni bağlayır. أُولَٰئِكَ sözündə vav yazılır, amma oxunmur."
+          },
+          {
+            "t": "items",
+            "title": "Sözlər",
+            "items": [
+              {
+                "ar": "هَٰذَا",
+                "latin": "hāẕā",
+                "az": "bu (kişi cinsi)",
+                "q": "2:25:20"
+              },
+              {
+                "ar": "هَٰذِهِ",
+                "latin": "hāẕihī",
+                "az": "bu (qadın cinsi)",
+                "q": "2:35:14"
+              },
+              {
+                "ar": "ذَٰلِكَ",
+                "latin": "ẕālikə",
+                "az": "o, həmin (kişi cinsi)",
+                "q": "2:2:1"
+              },
+              {
+                "ar": "تِلْكَ",
+                "latin": "tilkə",
+                "az": "o, həmin (qadın cinsi)",
+                "q": "2:111:11"
+              },
+              {
+                "ar": "أُولَٰئِكَ",
+                "latin": "ulā'ikə",
+                "az": "onlar, həmin kəslər",
+                "q": "2:5:1"
+              },
+              {
+                "ar": "الَّذِي",
+                "latin": "əlləẕī",
+                "az": "o kəs ki",
+                "q": "2:17:3"
+              },
+              {
+                "ar": "الَّذِينَ",
+                "latin": "əlləẕīnə",
+                "az": "o kəslər ki",
+                "q": "1:7:2"
+              },
+              {
+                "ar": "الَّتِي",
+                "latin": "əllətī",
+                "az": "o ki (qadın cinsi)",
+                "q": "2:24:8"
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "s6",
+        "title": "Göy, yer, təbiət",
+        "goal": "12 söz",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Quran tez-tez təbiətə baxıb düşünməyə çağırır. Bu sözlərin bəzisi eyni zamanda surə adıdır: Şəms, Qəmər, Leyl."
+          },
+          {
+            "t": "items",
+            "title": "Sözlər",
+            "items": [
+              {
+                "ar": "السَّمَاءِ",
+                "latin": "əs-səmā'i",
+                "az": "göy",
+                "q": "2:19:4"
+              },
+              {
+                "ar": "الْأَرْضِ",
+                "latin": "əl-ərḍi",
+                "az": "yer",
+                "q": "2:11:7"
+              },
+              {
+                "ar": "الشَّمْسُ",
+                "latin": "əş-şəmsu",
+                "az": "günəş",
+                "q": "36:40:2"
+              },
+              {
+                "ar": "الْقَمَرُ",
+                "latin": "əl-qaməru",
+                "az": "ay",
+                "q": "54:1:4"
+              },
+              {
+                "ar": "النُّجُومُ",
+                "latin": "ən-nucūmu",
+                "az": "ulduzlar",
+                "q": "77:8:2"
+              },
+              {
+                "ar": "اللَّيْلِ",
+                "latin": "əl-leyli",
+                "az": "gecə",
+                "q": "2:164:7"
+              },
+              {
+                "ar": "النَّهَارِ",
+                "latin": "ən-nəhāri",
+                "az": "gündüz",
+                "q": "3:27:4"
+              },
+              {
+                "ar": "الْمَاءِ",
+                "latin": "əl-mā'i",
+                "az": "su",
+                "q": "7:50:10"
+              },
+              {
+                "ar": "الْبَحْرِ",
+                "latin": "əl-bəḥri",
+                "az": "dəniz",
+                "q": "2:164:13"
+              },
+              {
+                "ar": "الْجِبَالُ",
+                "latin": "əl-cibālu",
+                "az": "dağlar",
+                "q": "13:31:6"
+              },
+              {
+                "ar": "النَّارِ",
+                "latin": "ən-nāri",
+                "az": "od",
+                "q": "2:39:7"
+              },
+              {
+                "ar": "الْأَنْهَارُ",
+                "latin": "əl-ənhāru",
+                "az": "çaylar",
+                "q": "2:25:12"
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "s7",
+        "title": "İnsan və ailə",
+        "goal": "11 söz",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Bu sözlərin bəzisi bizə tanışdır: insan, nəfs, qövm, qəlb."
+          },
+          {
+            "t": "items",
+            "title": "Sözlər",
+            "items": [
+              {
+                "ar": "النَّاسِ",
+                "latin": "ən-nāsi",
+                "az": "insanlar",
+                "q": "2:8:2"
+              },
+              {
+                "ar": "الْإِنسَانَ",
+                "latin": "əl-insānə",
+                "az": "insan",
+                "q": "10:12:3"
+              },
+              {
+                "ar": "نَفْسٌ",
+                "latin": "nəfsun",
+                "az": "nəfs, can, kəs",
+                "q": "2:48:5"
+              },
+              {
+                "ar": "رَجُلٌ",
+                "latin": "raculun",
+                "az": "kişi",
+                "q": "4:12:52"
+              },
+              {
+                "ar": "امْرَأَةٌ",
+                "latin": "imra'ətun",
+                "az": "qadın",
+                "q": "4:12:56"
+              },
+              {
+                "ar": "وَلَدٌ",
+                "latin": "vələdun",
+                "az": "övlad",
+                "q": "3:47:6"
+              },
+              {
+                "ar": "قَوْمٌ",
+                "latin": "qavmun",
+                "az": "qövm, xalq",
+                "q": "5:11:10"
+              },
+              {
+                "ar": "قُلُوبُ",
+                "latin": "qulūbu",
+                "az": "qəlblər",
+                "q": "9:117:18"
+              },
+              {
+                "ar": "أَعْيُنٌ",
+                "latin": "əʿyunun",
+                "az": "gözlər",
+                "q": "7:179:14"
+              },
+              {
+                "ar": "أَخٌ",
+                "latin": "əxun",
+                "az": "qardaş",
+                "q": "4:12:58"
+              },
+              {
+                "ar": "عِبَادُ",
+                "latin": "ʿibādu",
+                "az": "qullar",
+                "q": "43:19:5"
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "s8",
+        "title": "İman və ibadət",
+        "goal": "14 söz",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Bu sözlər Quranın əsas mövzularını açır."
+          },
+          {
+            "t": "items",
+            "title": "Sözlər",
+            "items": [
+              {
+                "ar": "الصَّلَاةَ",
+                "latin": "əṣ-ṣalātə",
+                "az": "namaz",
+                "q": "2:3:5"
+              },
+              {
+                "ar": "الزَّكَاةَ",
+                "latin": "əz-zəkātə",
+                "az": "zəkat",
+                "q": "2:43:4"
+              },
+              {
+                "ar": "الْقُرْآنُ",
+                "latin": "əl-qur'ānu",
+                "az": "Quran",
+                "q": "2:185:6"
+              },
+              {
+                "ar": "الْكِتَابُ",
+                "latin": "əl-kitābu",
+                "az": "Kitab",
+                "q": "2:2:2"
+              },
+              {
+                "ar": "آيَاتُ",
+                "latin": "āyātu",
+                "az": "ayələr, əlamətlər",
+                "q": "2:252:2"
+              },
+              {
+                "ar": "الْجَنَّةَ",
+                "latin": "əl-cənnətə",
+                "az": "cənnət",
+                "q": "2:35:6"
+              },
+              {
+                "ar": "الْآخِرَةِ",
+                "latin": "əl-āxirati",
+                "az": "axirət",
+                "q": "2:102:64"
+              },
+              {
+                "ar": "الدُّنْيَا",
+                "latin": "əd-dunyā",
+                "az": "dünya",
+                "q": "2:85:38"
+              },
+              {
+                "ar": "الْحَقُّ",
+                "latin": "əl-ḥaqqu",
+                "az": "haqq",
+                "q": "2:26:17"
+              },
+              {
+                "ar": "هُدًى",
+                "latin": "hudən",
+                "az": "doğru yol",
+                "q": "2:2:6"
+              },
+              {
+                "ar": "رَحْمَةً",
+                "latin": "raḥmətən",
+                "az": "mərhəmət",
+                "q": "3:8:12"
+              },
+              {
+                "ar": "عَذَابٌ",
+                "latin": "ʿaẕābun",
+                "az": "əzab",
+                "q": "2:7:11"
+              },
+              {
+                "ar": "صِرَاطٍ",
+                "latin": "ṣirāṭin",
+                "az": "yol",
+                "q": "2:142:20"
+              },
+              {
+                "ar": "أَجْرٌ",
+                "latin": "əcrun",
+                "az": "mükafat",
+                "q": "3:172:14"
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "s9",
+        "title": "Ən çox işlənən fellər",
+        "goal": "12 söz",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Ərəb lüğətində feli \"o etdi\" formasında öyrənirlər. Bu, ən sadə formadır, qalanları ondan düzəlir. آمَنُوا kimi sözlərin sonundakı əlif yalnız yazılır, oxunmur."
+          },
+          {
+            "t": "items",
+            "title": "Fellər",
+            "items": [
+              {
+                "ar": "قَالَ",
+                "latin": "qālə",
+                "az": "dedi",
+                "q": "2:30:2"
+              },
+              {
+                "ar": "كَانَ",
+                "latin": "kānə",
+                "az": "idi",
+                "q": "2:75:6"
+              },
+              {
+                "ar": "خَلَقَ",
+                "latin": "xaləqa",
+                "az": "yaratdı",
+                "q": "2:29:3"
+              },
+              {
+                "ar": "جَعَلَ",
+                "latin": "cəʿalə",
+                "az": "etdi, qoydu",
+                "q": "2:22:2"
+              },
+              {
+                "ar": "جَاءَ",
+                "latin": "cā'ə",
+                "az": "gəldi",
+                "q": "4:43:27"
+              },
+              {
+                "ar": "أَنْزَلَ",
+                "latin": "ənzələ",
+                "az": "nazil etdi, endirdi",
+                "q": "2:90:8"
+              },
+              {
+                "ar": "آمَنَ",
+                "latin": "āmənə",
+                "az": "iman gətirdi",
+                "q": "2:13:6"
+              },
+              {
+                "ar": "آمَنُوا",
+                "latin": "āmənū",
+                "az": "iman gətirdilər",
+                "q": "2:9:4"
+              },
+              {
+                "ar": "كَفَرُوا",
+                "latin": "kəfərū",
+                "az": "inkar etdilər",
+                "q": "2:6:3"
+              },
+              {
+                "ar": "عَمِلُوا",
+                "latin": "ʿamilū",
+                "az": "etdilər, işlədilər",
+                "q": "6:132:4"
+              },
+              {
+                "ar": "يَشَاءُ",
+                "latin": "yəşā'u",
+                "az": "istəyir",
+                "q": "2:90:18"
+              },
+              {
+                "ar": "يَعْلَمُ",
+                "latin": "yəʿləmu",
+                "az": "bilir",
+                "q": "2:77:5"
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "s10",
+        "title": "Saylar",
+        "goal": "1-dən 10-a",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Bu sayların hamısı Quranda var. Sayın sonluğu cümlədəki yerinə görə dəyişə bilər."
+          },
+          {
+            "t": "items",
+            "title": "Saylar",
+            "items": [
+              {
+                "ar": "وَاحِدٌ",
+                "latin": "vāḥidun",
+                "az": "bir",
+                "q": "2:163:3"
+              },
+              {
+                "ar": "اثْنَانِ",
+                "latin": "is̱nāni",
+                "az": "iki",
+                "q": "5:106:12"
+              },
+              {
+                "ar": "ثَلَاثَةُ",
+                "latin": "s̱əlās̱ətu",
+                "az": "üç",
+                "q": "65:4:10"
+              },
+              {
+                "ar": "أَرْبَعَةٌ",
+                "latin": "ərbəʿatun",
+                "az": "dörd",
+                "q": "9:36:17"
+              },
+              {
+                "ar": "خَمْسَةٌ",
+                "latin": "xamsətun",
+                "az": "beş",
+                "q": "18:22:6"
+              },
+              {
+                "ar": "سِتَّةِ",
+                "latin": "sittəti",
+                "az": "altı",
+                "q": "7:54:9"
+              },
+              {
+                "ar": "سَبْعَةٌ",
+                "latin": "səbʿatun",
+                "az": "yeddi",
+                "q": "18:22:12"
+              },
+              {
+                "ar": "ثَمَانِيَةٌ",
+                "latin": "s̱əmāniyətun",
+                "az": "səkkiz",
+                "q": "69:17:9"
+              },
+              {
+                "ar": "تِسْعَةُ",
+                "latin": "tisʿatu",
+                "az": "doqquz",
+                "q": "27:48:4"
+              },
+              {
+                "ar": "عَشَرَةٌ",
+                "latin": "ʿaşəratun",
+                "az": "on",
+                "q": "2:196:57"
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "s11",
+        "title": "Gündəlik ifadələr",
+        "goal": "Mənasını bilərək deyin",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Hər gün dediyimiz bu ifadələr Quranda da keçir."
+          },
+          {
+            "t": "items",
+            "title": "İfadələr",
+            "items": [
+              {
+                "ar": "بِسْمِ اللَّهِ",
+                "latin": "bismi-llāhi",
+                "az": "Allahın adı ilə",
+                "q": "1:1:1-2"
+              },
+              {
+                "ar": "الْحَمْدُ لِلَّهِ",
+                "latin": "əl-ḥamdu lillāhi",
+                "az": "Həmd Allaha məxsusdur",
+                "q": "1:2:1-2"
+              },
+              {
+                "ar": "سُبْحَانَ اللَّهِ",
+                "latin": "subḥāna-llāhi",
+                "az": "Allah pakdır, nöqsansızdır",
+                "q": "23:91:21-22"
+              },
+              {
+                "ar": "إِنْ شَاءَ اللَّهُ",
+                "latin": "in şā'a-llāhu",
+                "az": "Allah istəsə",
+                "q": "2:70:14-16"
+              },
+              {
+                "ar": "مَا شَاءَ اللَّهُ",
+                "latin": "mā şā'a-llāhu",
+                "az": "Allah necə istəyibsə, elədir",
+                "q": "6:128:29-31"
+              },
+              {
+                "ar": "لَا إِلَٰهَ إِلَّا اللَّهُ",
+                "latin": "lā ilāhə illa-llāhu",
+                "az": "Allahdan başqa ilah yoxdur",
+                "q": "37:35:6-9"
+              },
+              {
+                "ar": "سَلَامٌ عَلَيْكُمْ",
+                "latin": "səlāmun ʿaleykum",
+                "az": "Sizə salam olsun",
+                "q": "6:54:7-8"
+              },
+              {
+                "ar": "حَسْبُنَا اللَّهُ",
+                "latin": "ḥasbuna-llāhu",
+                "az": "Allah bizə yetər",
+                "q": "3:173:14-15"
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      }
+    ]
+  },
+  {
+    "id": "sureler",
+    "title": "Surələri anlayırıq",
+    "about": "Namazda oxunan qısa surələr, söz-söz.",
+    "lessons": [
+      {
+        "id": "f1",
+        "title": "Fatihə, 1-4",
+        "goal": "13 söz",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Fatihə Quranın ilk surəsidir və hər namazda oxunur. İlk ayələr Allahı tanıdır: O mərhəmətlidir və haqq-hesab gününün sahibidir."
+          },
+          {
+            "t": "ayahs",
+            "surah": 1,
+            "ayahs": [
+              {
+                "n": 1,
+                "words": [
+                  {
+                    "ar": "بِسْمِ",
+                    "latin": "bismi",
+                    "az": "adı ilə",
+                    "q": "1:1:1"
+                  },
+                  {
+                    "ar": "اللَّهِ",
+                    "latin": "Allāhi",
+                    "az": "Allahın",
+                    "q": "1:1:2"
+                  },
+                  {
+                    "ar": "الرَّحْمَٰنِ",
+                    "latin": "ər-raḥmāni",
+                    "az": "Mərhəməti geniş",
+                    "q": "1:1:3"
+                  },
+                  {
+                    "ar": "الرَّحِيمِ",
+                    "latin": "ər-raḥīmi",
+                    "az": "Çox rəhmli",
+                    "q": "1:1:4"
+                  }
+                ]
+              },
+              {
+                "n": 2,
+                "words": [
+                  {
+                    "ar": "الْحَمْدُ",
+                    "latin": "əl-ḥamdu",
+                    "az": "həmd",
+                    "q": "1:2:1"
+                  },
+                  {
+                    "ar": "لِلَّهِ",
+                    "latin": "lillāhi",
+                    "az": "Allaha məxsusdur",
+                    "q": "1:2:2"
+                  },
+                  {
+                    "ar": "رَبِّ",
+                    "latin": "rabbi",
+                    "az": "Rəbbi",
+                    "q": "1:2:3"
+                  },
+                  {
+                    "ar": "الْعَالَمِينَ",
+                    "latin": "əl-ʿāləmīnə",
+                    "az": "aləmlərin",
+                    "q": "1:2:4"
+                  }
+                ]
+              },
+              {
+                "n": 3,
+                "words": [
+                  {
+                    "ar": "الرَّحْمَٰنِ",
+                    "latin": "ər-raḥmāni",
+                    "az": "Mərhəməti geniş",
+                    "q": "1:3:1"
+                  },
+                  {
+                    "ar": "الرَّحِيمِ",
+                    "latin": "ər-raḥīmi",
+                    "az": "Çox rəhmli",
+                    "q": "1:3:2"
+                  }
+                ]
+              },
+              {
+                "n": 4,
+                "words": [
+                  {
+                    "ar": "مَالِكِ",
+                    "latin": "māliki",
+                    "az": "sahibi",
+                    "q": "1:4:1"
+                  },
+                  {
+                    "ar": "يَوْمِ",
+                    "latin": "yəvmi",
+                    "az": "gününün",
+                    "q": "1:4:2"
+                  },
+                  {
+                    "ar": "الدِّينِ",
+                    "latin": "əd-dīni",
+                    "az": "haqq-hesab",
+                    "q": "1:4:3"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "f2",
+        "title": "Fatihə, 5-7",
+        "goal": "16 söz",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Surənin ikinci yarısı duadır: biz Allahdan doğru yolu istəyirik."
+          },
+          {
+            "t": "ayahs",
+            "surah": 1,
+            "ayahs": [
+              {
+                "n": 5,
+                "words": [
+                  {
+                    "ar": "إِيَّاكَ",
+                    "latin": "iyyākə",
+                    "az": "yalnız Sənə",
+                    "q": "1:5:1"
+                  },
+                  {
+                    "ar": "نَعْبُدُ",
+                    "latin": "nəʿbudu",
+                    "az": "ibadət edirik",
+                    "q": "1:5:2"
+                  },
+                  {
+                    "ar": "وَإِيَّاكَ",
+                    "latin": "və iyyākə",
+                    "az": "və yalnız Səndən",
+                    "q": "1:5:3"
+                  },
+                  {
+                    "ar": "نَسْتَعِينُ",
+                    "latin": "nəstəʿīnu",
+                    "az": "kömək istəyirik",
+                    "q": "1:5:4"
+                  }
+                ]
+              },
+              {
+                "n": 6,
+                "words": [
+                  {
+                    "ar": "اهْدِنَا",
+                    "latin": "ihdinā",
+                    "az": "bizi yönəlt",
+                    "q": "1:6:1"
+                  },
+                  {
+                    "ar": "الصِّرَاطَ",
+                    "latin": "əṣ-ṣirāṭa",
+                    "az": "yola",
+                    "q": "1:6:2"
+                  },
+                  {
+                    "ar": "الْمُسْتَقِيمَ",
+                    "latin": "əl-mustəqīmə",
+                    "az": "doğru, düz",
+                    "q": "1:6:3"
+                  }
+                ]
+              },
+              {
+                "n": 7,
+                "words": [
+                  {
+                    "ar": "صِرَاطَ",
+                    "latin": "ṣirāṭa",
+                    "az": "yoluna",
+                    "q": "1:7:1"
+                  },
+                  {
+                    "ar": "الَّذِينَ",
+                    "latin": "əlləẕīnə",
+                    "az": "o kəslərin ki",
+                    "q": "1:7:2"
+                  },
+                  {
+                    "ar": "أَنْعَمْتَ",
+                    "latin": "ənʿamtə",
+                    "az": "nemət verdin",
+                    "q": "1:7:3"
+                  },
+                  {
+                    "ar": "عَلَيْهِمْ",
+                    "latin": "ʿaleyhim",
+                    "az": "onlara",
+                    "q": "1:7:4"
+                  },
+                  {
+                    "ar": "غَيْرِ",
+                    "latin": "ğayri",
+                    "az": "qeyri, olmayan",
+                    "q": "1:7:5"
+                  },
+                  {
+                    "ar": "الْمَغْضُوبِ",
+                    "latin": "əl-məğḍūbi",
+                    "az": "qəzəbə düçar olmuş",
+                    "q": "1:7:6"
+                  },
+                  {
+                    "ar": "عَلَيْهِمْ",
+                    "latin": "ʿaleyhim",
+                    "az": "onlara",
+                    "q": "1:7:7"
+                  },
+                  {
+                    "ar": "وَلَا",
+                    "latin": "və lā",
+                    "az": "və nə də",
+                    "q": "1:7:8"
+                  },
+                  {
+                    "ar": "الضَّالِّينَ",
+                    "latin": "əḍ-ḍāllīnə",
+                    "az": "azmışların",
+                    "q": "1:7:9"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "f3",
+        "title": "İxlas",
+        "goal": "15 söz",
+        "steps": [
+          {
+            "t": "text",
+            "text": "İxlas surəsi Allahın təkliyini dörd qısa ayədə izah edir. لَمْ keçmişi inkar edir: لَمْ يَلِدْ \"doğmayıb\"."
+          },
+          {
+            "t": "ayahs",
+            "surah": 112,
+            "ayahs": [
+              {
+                "n": 1,
+                "words": [
+                  {
+                    "ar": "قُلْ",
+                    "latin": "qul",
+                    "az": "de",
+                    "q": "112:1:1"
+                  },
+                  {
+                    "ar": "هُوَ",
+                    "latin": "huvə",
+                    "az": "O",
+                    "q": "112:1:2"
+                  },
+                  {
+                    "ar": "اللَّهُ",
+                    "latin": "Allāhu",
+                    "az": "Allah",
+                    "q": "112:1:3"
+                  },
+                  {
+                    "ar": "أَحَدٌ",
+                    "latin": "əḥadun",
+                    "az": "təkdir",
+                    "q": "112:1:4"
+                  }
+                ]
+              },
+              {
+                "n": 2,
+                "words": [
+                  {
+                    "ar": "اللَّهُ",
+                    "latin": "Allāhu",
+                    "az": "Allah",
+                    "q": "112:2:1"
+                  },
+                  {
+                    "ar": "الصَّمَدُ",
+                    "latin": "əṣ-ṣamədu",
+                    "az": "heç kimə möhtac olmayan, hamının möhtac olduğu",
+                    "q": "112:2:2"
+                  }
+                ]
+              },
+              {
+                "n": 3,
+                "words": [
+                  {
+                    "ar": "لَمْ",
+                    "latin": "ləm",
+                    "az": "-mayıb (inkar)",
+                    "q": "112:3:1"
+                  },
+                  {
+                    "ar": "يَلِدْ",
+                    "latin": "yəlid",
+                    "az": "doğmaq",
+                    "q": "112:3:2"
+                  },
+                  {
+                    "ar": "وَلَمْ",
+                    "latin": "və ləm",
+                    "az": "və -mayıb",
+                    "q": "112:3:3"
+                  },
+                  {
+                    "ar": "يُولَدْ",
+                    "latin": "yūləd",
+                    "az": "doğulmaq",
+                    "q": "112:3:4"
+                  }
+                ]
+              },
+              {
+                "n": 4,
+                "words": [
+                  {
+                    "ar": "وَلَمْ",
+                    "latin": "və ləm",
+                    "az": "və -mayıb",
+                    "q": "112:4:1"
+                  },
+                  {
+                    "ar": "يَكُن",
+                    "latin": "yəkun",
+                    "az": "olmaq",
+                    "q": "112:4:2"
+                  },
+                  {
+                    "ar": "لَّهُ",
+                    "latin": "ləhū",
+                    "az": "Onun",
+                    "q": "112:4:3"
+                  },
+                  {
+                    "ar": "كُفُوًا",
+                    "latin": "kufuvən",
+                    "az": "tayı, bərabəri",
+                    "q": "112:4:4"
+                  },
+                  {
+                    "ar": "أَحَدٌ",
+                    "latin": "əḥadun",
+                    "az": "heç kim",
+                    "q": "112:4:5"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "f4",
+        "title": "Kövsər",
+        "goal": "10 söz",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Quranın ən qısa surəsidir. Burada bir sözün içində bir neçə məna var: أَعْطَيْنَاكَ = verdik + sənə."
+          },
+          {
+            "t": "ayahs",
+            "surah": 108,
+            "ayahs": [
+              {
+                "n": 1,
+                "words": [
+                  {
+                    "ar": "إِنَّا",
+                    "latin": "innā",
+                    "az": "həqiqətən, Biz",
+                    "q": "108:1:1"
+                  },
+                  {
+                    "ar": "أَعْطَيْنَاكَ",
+                    "latin": "əʿṭaynākə",
+                    "az": "sənə verdik",
+                    "q": "108:1:2"
+                  },
+                  {
+                    "ar": "الْكَوْثَرَ",
+                    "latin": "əl-kəvs̱əra",
+                    "az": "Kövsəri, bol xeyri",
+                    "q": "108:1:3"
+                  }
+                ]
+              },
+              {
+                "n": 2,
+                "words": [
+                  {
+                    "ar": "فَصَلِّ",
+                    "latin": "fəṣalli",
+                    "az": "elə isə namaz qıl",
+                    "q": "108:2:1"
+                  },
+                  {
+                    "ar": "لِرَبِّكَ",
+                    "latin": "lirabbikə",
+                    "az": "Rəbbin üçün",
+                    "q": "108:2:2"
+                  },
+                  {
+                    "ar": "وَانْحَرْ",
+                    "latin": "vənḥar",
+                    "az": "və qurban kəs",
+                    "q": "108:2:3"
+                  }
+                ]
+              },
+              {
+                "n": 3,
+                "words": [
+                  {
+                    "ar": "إِنَّ",
+                    "latin": "innə",
+                    "az": "həqiqətən",
+                    "q": "108:3:1"
+                  },
+                  {
+                    "ar": "شَانِئَكَ",
+                    "latin": "şāni'əkə",
+                    "az": "sənə kin bəsləyən",
+                    "q": "108:3:2"
+                  },
+                  {
+                    "ar": "هُوَ",
+                    "latin": "huvə",
+                    "az": "odur",
+                    "q": "108:3:3"
+                  },
+                  {
+                    "ar": "الْأَبْتَرُ",
+                    "latin": "əl-əbtəru",
+                    "az": "sonu kəsik",
+                    "q": "108:3:4"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "f5",
+        "title": "Əsr",
+        "goal": "14 söz",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Əvvəldəki \"vav\" burada and bildirir: وَالْعَصْرِ \"zamana and olsun\"."
+          },
+          {
+            "t": "ayahs",
+            "surah": 103,
+            "ayahs": [
+              {
+                "n": 1,
+                "words": [
+                  {
+                    "ar": "وَالْعَصْرِ",
+                    "latin": "vəl-ʿaṣri",
+                    "az": "zamana and olsun",
+                    "q": "103:1:1"
+                  }
+                ]
+              },
+              {
+                "n": 2,
+                "words": [
+                  {
+                    "ar": "إِنَّ",
+                    "latin": "innə",
+                    "az": "həqiqətən",
+                    "q": "103:2:1"
+                  },
+                  {
+                    "ar": "الْإِنسَانَ",
+                    "latin": "əl-insānə",
+                    "az": "insan",
+                    "q": "103:2:2"
+                  },
+                  {
+                    "ar": "لَفِي",
+                    "latin": "ləfī",
+                    "az": "içindədir",
+                    "q": "103:2:3"
+                  },
+                  {
+                    "ar": "خُسْرٍ",
+                    "latin": "xusrin",
+                    "az": "ziyan",
+                    "q": "103:2:4"
+                  }
+                ]
+              },
+              {
+                "n": 3,
+                "words": [
+                  {
+                    "ar": "إِلَّا",
+                    "latin": "illā",
+                    "az": "istisna olmaqla",
+                    "q": "103:3:1"
+                  },
+                  {
+                    "ar": "الَّذِينَ",
+                    "latin": "əlləẕīnə",
+                    "az": "o kəslər ki",
+                    "q": "103:3:2"
+                  },
+                  {
+                    "ar": "آمَنُوا",
+                    "latin": "āmənū",
+                    "az": "iman gətirdilər",
+                    "q": "103:3:3"
+                  },
+                  {
+                    "ar": "وَعَمِلُوا",
+                    "latin": "və ʿamilū",
+                    "az": "və etdilər",
+                    "q": "103:3:4"
+                  },
+                  {
+                    "ar": "الصَّالِحَاتِ",
+                    "latin": "əṣ-ṣāliḥāti",
+                    "az": "yaxşı işlər",
+                    "q": "103:3:5"
+                  },
+                  {
+                    "ar": "وَتَوَاصَوْا",
+                    "latin": "və təvāṣav",
+                    "az": "və bir-birinə tövsiyə etdilər",
+                    "q": "103:3:6"
+                  },
+                  {
+                    "ar": "بِالْحَقِّ",
+                    "latin": "bil-ḥaqqi",
+                    "az": "haqqı",
+                    "q": "103:3:7"
+                  },
+                  {
+                    "ar": "وَتَوَاصَوْا",
+                    "latin": "və təvāṣav",
+                    "az": "və bir-birinə tövsiyə etdilər",
+                    "q": "103:3:8"
+                  },
+                  {
+                    "ar": "بِالصَّبْرِ",
+                    "latin": "biṣ-ṣabri",
+                    "az": "səbri",
+                    "q": "103:3:9"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "f6",
+        "title": "Nəsr",
+        "goal": "19 söz",
+        "steps": [
+          {
+            "t": "text",
+            "text": "نَصْرُ اللَّهِ \"Allahın köməyi\" deməkdir: birinci isim əl- və tənvin almır, ikincisi yiyəlik bildirir."
+          },
+          {
+            "t": "ayahs",
+            "surah": 110,
+            "ayahs": [
+              {
+                "n": 1,
+                "words": [
+                  {
+                    "ar": "إِذَا",
+                    "latin": "iẕā",
+                    "az": "-anda, nə vaxt ki",
+                    "q": "110:1:1"
+                  },
+                  {
+                    "ar": "جَاءَ",
+                    "latin": "cā'ə",
+                    "az": "gəldi",
+                    "q": "110:1:2"
+                  },
+                  {
+                    "ar": "نَصْرُ",
+                    "latin": "nəṣru",
+                    "az": "köməyi",
+                    "q": "110:1:3"
+                  },
+                  {
+                    "ar": "اللَّهِ",
+                    "latin": "Allāhi",
+                    "az": "Allahın",
+                    "q": "110:1:4"
+                  },
+                  {
+                    "ar": "وَالْفَتْحُ",
+                    "latin": "vəl-fətḥu",
+                    "az": "və fəth",
+                    "q": "110:1:5"
+                  }
+                ]
+              },
+              {
+                "n": 2,
+                "words": [
+                  {
+                    "ar": "وَرَأَيْتَ",
+                    "latin": "və ra'eytə",
+                    "az": "və gördün",
+                    "q": "110:2:1"
+                  },
+                  {
+                    "ar": "النَّاسَ",
+                    "latin": "ən-nāsə",
+                    "az": "insanları",
+                    "q": "110:2:2"
+                  },
+                  {
+                    "ar": "يَدْخُلُونَ",
+                    "latin": "yədxulūnə",
+                    "az": "daxil olurlar",
+                    "q": "110:2:3"
+                  },
+                  {
+                    "ar": "فِي",
+                    "latin": "fī",
+                    "az": "-a, içinə",
+                    "q": "110:2:4"
+                  },
+                  {
+                    "ar": "دِينِ",
+                    "latin": "dīni",
+                    "az": "dininə",
+                    "q": "110:2:5"
+                  },
+                  {
+                    "ar": "اللَّهِ",
+                    "latin": "Allāhi",
+                    "az": "Allahın",
+                    "q": "110:2:6"
+                  },
+                  {
+                    "ar": "أَفْوَاجًا",
+                    "latin": "əfvācən",
+                    "az": "dəstə-dəstə",
+                    "q": "110:2:7"
+                  }
+                ]
+              },
+              {
+                "n": 3,
+                "words": [
+                  {
+                    "ar": "فَسَبِّحْ",
+                    "latin": "fəsəbbiḥ",
+                    "az": "onda təsbih et (pak olduğunu de)",
+                    "q": "110:3:1"
+                  },
+                  {
+                    "ar": "بِحَمْدِ",
+                    "latin": "biḥamdi",
+                    "az": "həmd ilə",
+                    "q": "110:3:2"
+                  },
+                  {
+                    "ar": "رَبِّكَ",
+                    "latin": "rabbikə",
+                    "az": "Rəbbinin",
+                    "q": "110:3:3"
+                  },
+                  {
+                    "ar": "وَاسْتَغْفِرْهُ",
+                    "latin": "vəstəğfirhu",
+                    "az": "və Ondan bağışlanma dilə",
+                    "q": "110:3:4"
+                  },
+                  {
+                    "ar": "إِنَّهُ",
+                    "latin": "innəhū",
+                    "az": "həqiqətən, O",
+                    "q": "110:3:5"
+                  },
+                  {
+                    "ar": "كَانَ",
+                    "latin": "kānə",
+                    "az": "-dır (daim)",
+                    "q": "110:3:6"
+                  },
+                  {
+                    "ar": "تَوَّابًا",
+                    "latin": "təvvābən",
+                    "az": "tövbələri qəbul edən",
+                    "q": "110:3:7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "f7",
+        "title": "Fələq",
+        "goal": "23 söz",
+        "steps": [
+          {
+            "t": "text",
+            "text": "مِنْ شَرِّ \"şərindən\" ifadəsi dörd dəfə təkrarlanır. Onu tanısanız, surənin üçdə birini başa düşürsünüz."
+          },
+          {
+            "t": "ayahs",
+            "surah": 113,
+            "ayahs": [
+              {
+                "n": 1,
+                "words": [
+                  {
+                    "ar": "قُلْ",
+                    "latin": "qul",
+                    "az": "de",
+                    "q": "113:1:1"
+                  },
+                  {
+                    "ar": "أَعُوذُ",
+                    "latin": "əʿūẕu",
+                    "az": "sığınıram",
+                    "q": "113:1:2"
+                  },
+                  {
+                    "ar": "بِرَبِّ",
+                    "latin": "birabbi",
+                    "az": "Rəbbinə",
+                    "q": "113:1:3"
+                  },
+                  {
+                    "ar": "الْفَلَقِ",
+                    "latin": "əl-fələqi",
+                    "az": "sübhün",
+                    "q": "113:1:4"
+                  }
+                ]
+              },
+              {
+                "n": 2,
+                "words": [
+                  {
+                    "ar": "مِن",
+                    "latin": "min",
+                    "az": "-dan",
+                    "q": "113:2:1"
+                  },
+                  {
+                    "ar": "شَرِّ",
+                    "latin": "şərri",
+                    "az": "şəri",
+                    "q": "113:2:2"
+                  },
+                  {
+                    "ar": "مَا",
+                    "latin": "mā",
+                    "az": "o şeylərin ki",
+                    "q": "113:2:3"
+                  },
+                  {
+                    "ar": "خَلَقَ",
+                    "latin": "xaləqa",
+                    "az": "yaratdı",
+                    "q": "113:2:4"
+                  }
+                ]
+              },
+              {
+                "n": 3,
+                "words": [
+                  {
+                    "ar": "وَمِن",
+                    "latin": "və min",
+                    "az": "və -dan",
+                    "q": "113:3:1"
+                  },
+                  {
+                    "ar": "شَرِّ",
+                    "latin": "şərri",
+                    "az": "şəri",
+                    "q": "113:3:2"
+                  },
+                  {
+                    "ar": "غَاسِقٍ",
+                    "latin": "ğāsiqin",
+                    "az": "qaranlıq gecənin",
+                    "q": "113:3:3"
+                  },
+                  {
+                    "ar": "إِذَا",
+                    "latin": "iẕā",
+                    "az": "-anda",
+                    "q": "113:3:4"
+                  },
+                  {
+                    "ar": "وَقَبَ",
+                    "latin": "vəqabə",
+                    "az": "çökdü",
+                    "q": "113:3:5"
+                  }
+                ]
+              },
+              {
+                "n": 4,
+                "words": [
+                  {
+                    "ar": "وَمِن",
+                    "latin": "və min",
+                    "az": "və -dan",
+                    "q": "113:4:1"
+                  },
+                  {
+                    "ar": "شَرِّ",
+                    "latin": "şərri",
+                    "az": "şəri",
+                    "q": "113:4:2"
+                  },
+                  {
+                    "ar": "النَّفَّاثَاتِ",
+                    "latin": "ən-nəffās̱āti",
+                    "az": "üfürənlərin",
+                    "q": "113:4:3"
+                  },
+                  {
+                    "ar": "فِي",
+                    "latin": "fī",
+                    "az": "-a, içinə",
+                    "q": "113:4:4"
+                  },
+                  {
+                    "ar": "الْعُقَدِ",
+                    "latin": "əl-ʿuqadi",
+                    "az": "düyünlər",
+                    "q": "113:4:5"
+                  }
+                ]
+              },
+              {
+                "n": 5,
+                "words": [
+                  {
+                    "ar": "وَمِن",
+                    "latin": "və min",
+                    "az": "və -dan",
+                    "q": "113:5:1"
+                  },
+                  {
+                    "ar": "شَرِّ",
+                    "latin": "şərri",
+                    "az": "şəri",
+                    "q": "113:5:2"
+                  },
+                  {
+                    "ar": "حَاسِدٍ",
+                    "latin": "ḥāsidin",
+                    "az": "həsəd aparanın",
+                    "q": "113:5:3"
+                  },
+                  {
+                    "ar": "إِذَا",
+                    "latin": "iẕā",
+                    "az": "-anda",
+                    "q": "113:5:4"
+                  },
+                  {
+                    "ar": "حَسَدَ",
+                    "latin": "ḥasədə",
+                    "az": "həsəd apardı",
+                    "q": "113:5:5"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      },
+      {
+        "id": "f8",
+        "title": "Nas",
+        "goal": "20 söz",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Allah burada üç adla çağırılır: insanların Rəbbi, Hökmdarı və İlahı."
+          },
+          {
+            "t": "ayahs",
+            "surah": 114,
+            "ayahs": [
+              {
+                "n": 1,
+                "words": [
+                  {
+                    "ar": "قُلْ",
+                    "latin": "qul",
+                    "az": "de",
+                    "q": "114:1:1"
+                  },
+                  {
+                    "ar": "أَعُوذُ",
+                    "latin": "əʿūẕu",
+                    "az": "sığınıram",
+                    "q": "114:1:2"
+                  },
+                  {
+                    "ar": "بِرَبِّ",
+                    "latin": "birabbi",
+                    "az": "Rəbbinə",
+                    "q": "114:1:3"
+                  },
+                  {
+                    "ar": "النَّاسِ",
+                    "latin": "ən-nāsi",
+                    "az": "insanların",
+                    "q": "114:1:4"
+                  }
+                ]
+              },
+              {
+                "n": 2,
+                "words": [
+                  {
+                    "ar": "مَلِكِ",
+                    "latin": "məliki",
+                    "az": "Hökmdarına",
+                    "q": "114:2:1"
+                  },
+                  {
+                    "ar": "النَّاسِ",
+                    "latin": "ən-nāsi",
+                    "az": "insanların",
+                    "q": "114:2:2"
+                  }
+                ]
+              },
+              {
+                "n": 3,
+                "words": [
+                  {
+                    "ar": "إِلَٰهِ",
+                    "latin": "ilāhi",
+                    "az": "İlahına",
+                    "q": "114:3:1"
+                  },
+                  {
+                    "ar": "النَّاسِ",
+                    "latin": "ən-nāsi",
+                    "az": "insanların",
+                    "q": "114:3:2"
+                  }
+                ]
+              },
+              {
+                "n": 4,
+                "words": [
+                  {
+                    "ar": "مِن",
+                    "latin": "min",
+                    "az": "-dan",
+                    "q": "114:4:1"
+                  },
+                  {
+                    "ar": "شَرِّ",
+                    "latin": "şərri",
+                    "az": "şəri",
+                    "q": "114:4:2"
+                  },
+                  {
+                    "ar": "الْوَسْوَاسِ",
+                    "latin": "əl-vəsvāsi",
+                    "az": "vəsvəsə verənin",
+                    "q": "114:4:3"
+                  },
+                  {
+                    "ar": "الْخَنَّاسِ",
+                    "latin": "əl-xannāsi",
+                    "az": "geri çəkilənin",
+                    "q": "114:4:4"
+                  }
+                ]
+              },
+              {
+                "n": 5,
+                "words": [
+                  {
+                    "ar": "الَّذِي",
+                    "latin": "əlləẕī",
+                    "az": "o ki",
+                    "q": "114:5:1"
+                  },
+                  {
+                    "ar": "يُوَسْوِسُ",
+                    "latin": "yuvəsvisu",
+                    "az": "vəsvəsə verir",
+                    "q": "114:5:2"
+                  },
+                  {
+                    "ar": "فِي",
+                    "latin": "fī",
+                    "az": "-a, içinə",
+                    "q": "114:5:3"
+                  },
+                  {
+                    "ar": "صُدُورِ",
+                    "latin": "ṣudūri",
+                    "az": "qəlblərinə, köksünə",
+                    "q": "114:5:4"
+                  },
+                  {
+                    "ar": "النَّاسِ",
+                    "latin": "ən-nāsi",
+                    "az": "insanların",
+                    "q": "114:5:5"
+                  }
+                ]
+              },
+              {
+                "n": 6,
+                "words": [
+                  {
+                    "ar": "مِنَ",
+                    "latin": "minə",
+                    "az": "-dan",
+                    "q": "114:6:1"
+                  },
+                  {
+                    "ar": "الْجِنَّةِ",
+                    "latin": "əl-cinnəti",
+                    "az": "cinlər",
+                    "q": "114:6:2"
+                  },
+                  {
+                    "ar": "وَالنَّاسِ",
+                    "latin": "vən-nāsi",
+                    "az": "və insanlar",
+                    "q": "114:6:3"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "quiz": []
+      }
+    ]
+  },
+  {
+    "id": "qrammatika",
+    "title": "Qrammatika",
+    "about": "Sözlərin necə qurulduğunu misallarla öyrənin.",
+    "lessons": [
+      {
+        "id": "q1",
+        "title": "Üç növ söz",
+        "goal": "İsim, fel, hərf",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Ərəbcə hər söz üç növdən biridir. İsim ad və ya xüsusiyyət bildirir. Fel iş və zaman bildirir. Hərf isə təkbaşına mənası tam olmayan köməkçi sözdür (-da, -dan, və). Burada \"hərf\" əlifba hərfi deyil, qrammatika terminidir."
+          },
+          {
+            "t": "items",
+            "title": "İsim",
+            "items": [
+              {
+                "ar": "كِتَابٌ",
+                "latin": "kitābun",
+                "az": "kitab",
+                "q": "2:89:3"
+              },
+              {
+                "ar": "عَلِيمٌ",
+                "latin": "ʿalīmun",
+                "az": "çox bilən",
+                "q": "2:29:19"
+              }
+            ]
+          },
+          {
+            "t": "items",
+            "title": "Fel",
+            "items": [
+              {
+                "ar": "خَلَقَ",
+                "latin": "xaləqa",
+                "az": "yaratdı",
+                "q": "2:29:3"
+              },
+              {
+                "ar": "يَعْلَمُ",
+                "latin": "yəʿləmu",
+                "az": "bilir",
+                "q": "2:77:5"
+              }
+            ]
+          },
+          {
+            "t": "items",
+            "title": "Hərf",
+            "items": [
+              {
+                "ar": "فِي",
+                "latin": "fī",
+                "az": "-da, içində",
+                "q": "2:10:1"
+              },
+              {
+                "ar": "ثُمَّ",
+                "latin": "s̱ummə",
+                "az": "sonra",
+                "q": "2:28:7"
+              }
+            ]
+          },
+          {
+            "t": "text",
+            "text": "İpucu: sözün əvvəlində əl- və ya sonunda tənvin varsa, o, isimdir."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "خَلَقَ hansı növ sözdür?",
+            "a": "Fel",
+            "wrong": ["İsim", "Hərf"]
+          },
+          {
+            "q": "كِتَابٌ hansı növ sözdür?",
+            "a": "İsim",
+            "wrong": ["Fel", "Hərf"]
+          },
+          {
+            "q": "فِي hansı növ sözdür?",
+            "a": "Hərf",
+            "wrong": ["Fel", "İsim"]
+          },
+          {
+            "q": "Sonunda tənvin olan söz nədir?",
+            "a": "İsim",
+            "wrong": ["Fel", "Hərf"]
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "title": "Kök: üç hərf",
+        "goal": "ع ل م → elm, alim",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Ərəb sözlərinin çoxu üç hərfli kökdən yaranır. Kökü tanısanız, yeni sözün mənasını təxmin edə bilərsiniz. ع ل م kökü \"bilmək\" ilə bağlıdır."
+          },
+          {
+            "t": "items",
+            "title": "ع ل م: bilmək",
+            "items": [
+              {
+                "ar": "عِلْمٌ",
+                "latin": "ʿilmun",
+                "az": "elm, bilik",
+                "q": "3:66:7"
+              },
+              {
+                "ar": "يَعْلَمُ",
+                "latin": "yəʿləmu",
+                "az": "bilir",
+                "q": "2:77:5"
+              },
+              {
+                "ar": "عَلِيمٌ",
+                "latin": "ʿalīmun",
+                "az": "çox bilən",
+                "q": "2:29:19"
+              },
+              {
+                "ar": "عَلَّمَ",
+                "latin": "ʿalləmə",
+                "az": "öyrətdi",
+                "q": "55:2:1"
+              }
+            ]
+          },
+          {
+            "t": "items",
+            "title": "ك ت ب: yazmaq",
+            "items": [
+              {
+                "ar": "كَتَبَ",
+                "latin": "kətəbə",
+                "az": "yazdı",
+                "q": "2:187:28"
+              },
+              {
+                "ar": "كِتَابٌ",
+                "latin": "kitābun",
+                "az": "kitab",
+                "q": "2:89:3"
+              },
+              {
+                "ar": "كُتُبٌ",
+                "latin": "kutubun",
+                "az": "kitablar",
+                "q": "98:3:2"
+              },
+              {
+                "ar": "كَاتِبٌ",
+                "latin": "kātibun",
+                "az": "yazan, katib",
+                "q": "2:282:13"
+              }
+            ]
+          },
+          {
+            "t": "items",
+            "title": "ر ح م: rəhm",
+            "items": [
+              {
+                "ar": "الرَّحْمَٰنِ",
+                "latin": "ər-raḥmāni",
+                "az": "Mərhəməti geniş",
+                "q": "1:1:3"
+              },
+              {
+                "ar": "الرَّحِيمِ",
+                "latin": "ər-raḥīmi",
+                "az": "Çox rəhmli",
+                "q": "1:1:4"
+              },
+              {
+                "ar": "رَحْمَةً",
+                "latin": "raḥmətən",
+                "az": "mərhəmət",
+                "q": "3:8:12"
+              }
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Ərəb kökü adətən neçə hərfdən ibarətdir?",
+            "a": "Üç",
+            "wrong": ["İki", "Beş"]
+          },
+          {
+            "q": "عَلِيمٌ hansı köklə bağlıdır?",
+            "a": "ع ل م",
+            "wrong": ["ك ت ب", "ر ح م"]
+          },
+          {
+            "q": "كَاتِبٌ hansı köklə bağlıdır?",
+            "a": "ك ت ب",
+            "wrong": ["ع ل م", "ر ح م"]
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "title": "Kişi və qadın cinsi",
+        "goal": "Tə mərbuta",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Ərəbcə hər isim ya kişi, ya da qadın cinsindədir. Sonunda ة (tə mərbuta) olan sözlər adətən qadın cinsindədir."
+          },
+          {
+            "t": "items",
+            "title": "Kişi cinsi",
+            "items": [
+              {
+                "ar": "مُؤْمِنٌ",
+                "latin": "mu'minun",
+                "az": "mömin kişi",
+                "q": "4:92:30"
+              },
+              {
+                "ar": "كِتَابٌ",
+                "latin": "kitābun",
+                "az": "kitab",
+                "q": "2:89:3"
+              }
+            ]
+          },
+          {
+            "t": "items",
+            "title": "Qadın cinsi",
+            "items": [
+              {
+                "ar": "مُؤْمِنَةٌ",
+                "latin": "mu'minətun",
+                "az": "mömin qadın",
+                "q": "2:221:7"
+              },
+              {
+                "ar": "جَنَّةٌ",
+                "latin": "cənnətun",
+                "az": "bağ, cənnət",
+                "q": "2:266:6"
+              },
+              {
+                "ar": "رَحْمَةٌ",
+                "latin": "raḥmətun",
+                "az": "mərhəmət",
+                "q": "18:98:3"
+              }
+            ]
+          },
+          {
+            "t": "text",
+            "text": "İstisnalar var: الشَّمْسُ (günəş), الْأَرْضِ (yer) və نَفْسٌ (nəfs) sonunda ة olmasa da, qadın cinsindədir."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Qadın cinsinin adi əlaməti hansıdır?",
+            "a": "ة",
+            "wrong": ["ا", "ب", "م"]
+          },
+          {
+            "q": "Hansı söz qadın cinsindədir?",
+            "a": "جَنَّةٌ",
+            "wrong": ["كِتَابٌ", "رَجُلٌ"]
+          },
+          {
+            "q": "Hansı söz ة olmadan da qadın cinsindədir?",
+            "a": "الشَّمْسُ",
+            "wrong": ["الْكِتَابُ", "الْقَمَرُ"]
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "title": "Müəyyən və qeyri-müəyyən",
+        "goal": "əl- və tənvin",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Tənvin \"bir, hansısa\" mənası verir. Əl- isə artıq məlum olan şeyi bildirir. İkisi eyni sözdə birlikdə olmur."
+          },
+          {
+            "t": "items",
+            "title": "Müqayisə edin",
+            "items": [
+              {
+                "ar": "كِتَابٌ",
+                "latin": "kitābun",
+                "az": "bir kitab",
+                "q": "2:89:3"
+              },
+              {
+                "ar": "الْكِتَابُ",
+                "latin": "əl-kitābu",
+                "az": "(məlum) kitab",
+                "q": "2:2:2"
+              },
+              {
+                "ar": "رَسُولٌ",
+                "latin": "rasūlun",
+                "az": "bir elçi",
+                "q": "2:87:19"
+              },
+              {
+                "ar": "الرَّسُولُ",
+                "latin": "ər-rasūlu",
+                "az": "(məlum) Elçi",
+                "q": "2:143:10"
+              }
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "q": "\"Bir kitab\" hansıdır?",
+            "a": "كِتَابٌ",
+            "wrong": ["الْكِتَابُ"]
+          },
+          {
+            "q": "Hansı yazılış səhvdir?",
+            "a": "الْكِتَابٌ",
+            "wrong": ["الْكِتَابُ", "كِتَابٌ"]
+          }
+        ]
+      },
+      {
+        "id": "q5",
+        "title": "Tək, iki və çox",
+        "goal": "İkilik və cəm",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Ərəbcə təkdən başqa ikilik (düz iki) və cəm (üç və daha çox) var. İkilik -āni / -eyni, kişi cəmi -ūnə / -īnə, qadın cəmi -āt şəkilçisi ilə düzəlir. Bir çox sözün cəmi isə daxildən dəyişir və əzbərlənir."
+          },
+          {
+            "t": "items",
+            "title": "İkilik",
+            "items": [
+              {
+                "ar": "رَجُلَانِ",
+                "latin": "raculāni",
+                "az": "iki kişi",
+                "q": "5:23:2"
+              },
+              {
+                "ar": "جَنَّتَانِ",
+                "latin": "cənnətāni",
+                "az": "iki bağ",
+                "q": "34:15:7"
+              }
+            ]
+          },
+          {
+            "t": "items",
+            "title": "Düzgün cəm",
+            "items": [
+              {
+                "ar": "الْمُؤْمِنُونَ",
+                "latin": "əl-mu'minūnə",
+                "az": "möminlər",
+                "q": "3:28:3"
+              },
+              {
+                "ar": "الْمُؤْمِنَاتُ",
+                "latin": "əl-mu'minātu",
+                "az": "mömin qadınlar",
+                "q": "60:10:6"
+              }
+            ]
+          },
+          {
+            "t": "items",
+            "title": "Daxildən dəyişən cəm",
+            "items": [
+              {
+                "ar": "رِجَالٌ",
+                "latin": "ricālun",
+                "az": "kişilər",
+                "q": "7:46:5"
+              },
+              {
+                "ar": "كُتُبٌ",
+                "latin": "kutubun",
+                "az": "kitablar",
+                "q": "98:3:2"
+              },
+              {
+                "ar": "قُلُوبٌ",
+                "latin": "qulūbun",
+                "az": "qəlblər",
+                "q": "7:179:9"
+              }
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "q": "رَجُلَانِ neçə nəfərdir?",
+            "a": "İki",
+            "wrong": ["Bir", "Üç və daha çox"]
+          },
+          {
+            "q": "Qadın cəminin şəkilçisi hansıdır?",
+            "a": "-āt",
+            "wrong": ["-ūnə", "-āni"]
+          },
+          {
+            "q": "كِتَابٌ sözünün cəmi hansıdır?",
+            "a": "كُتُبٌ",
+            "wrong": ["كَاتِبٌ", "كَتَبَ"]
+          }
+        ]
+      },
+      {
+        "id": "q6",
+        "title": "Sonluq mənanı göstərir",
+        "goal": "-u, -ə, -i",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Sözün son hərəkəsi onun cümlədəki rolunu göstərir. -u: işi görən. -ə: işin yönəldiyi (\"nəyi, kimi\"). -i: ön qoşmadan (\"-da, -dan\" bildirən söz) sonra və yiyəlikdə."
+          },
+          {
+            "t": "items",
+            "title": "Eyni söz, üç sonluq",
+            "items": [
+              {
+                "ar": "اللَّهُ",
+                "latin": "Allāhu",
+                "az": "Allah (işi görən)",
+                "q": "2:7:2"
+              },
+              {
+                "ar": "اللَّهَ",
+                "latin": "Allāhə",
+                "az": "Allahı",
+                "q": "2:9:2"
+              },
+              {
+                "ar": "اللَّهِ",
+                "latin": "Allāhi",
+                "az": "Allahın (yiyəlik)",
+                "q": "1:1:2"
+              }
+            ]
+          },
+          {
+            "t": "text",
+            "text": "Məsələn: خَلَقَ اللَّهُ \"Allah yaratdı\", اعْبُدُوا اللَّهَ \"Allaha ibadət edin\", بِسْمِ اللَّهِ \"Allahın adı ilə\"."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "İşi görən sözün sonluğu adətən hansıdır?",
+            "a": "-u",
+            "wrong": ["-ə", "-i"]
+          },
+          {
+            "q": "Ön qoşmadan sonra hansı sonluq gəlir?",
+            "a": "-i",
+            "wrong": ["-u", "-ə"]
+          }
+        ]
+      },
+      {
+        "id": "q7",
+        "title": "İsimlə başlayan cümlə",
+        "goal": "\"-dır\" sözü yoxdur",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Ərəbcə indiki zamanda \"-dır\" sözü yoxdur. İki ismi yan-yana qoymaq kifayətdir: اللَّهُ غَفُورٌ \"Allah bağışlayandır\". Yiyəlikdən fərqi: burada birinci isim müəyyəndir, ikincisi isə onun haqqında xəbər verir və adətən -u, -un ilə bitir."
+          },
+          {
+            "t": "items",
+            "title": "Cümlələr",
+            "items": [
+              {
+                "ar": "اللَّهُ الصَّمَدُ",
+                "latin": "Allāhu-ṣ-ṣamədu",
+                "az": "Allah heç kimə möhtac deyil",
+                "q": "112:2:1-2"
+              },
+              {
+                "ar": "مُحَمَّدٌ رَسُولُ اللَّهِ",
+                "latin": "muḥammədun rasūlu-llāhi",
+                "az": "Məhəmməd Allahın elçisidir",
+                "q": "48:29:1-3"
+              },
+              {
+                "ar": "اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ",
+                "latin": "Allāhu nūru-s-səmāvāti vəl-ərḍi",
+                "az": "Allah göylərin və yerin nurudur",
+                "q": "24:35:1-4"
+              },
+              {
+                "ar": "هَٰذَا صِرَاطٌ مُسْتَقِيمٌ",
+                "latin": "hāẕā ṣirāṭun mustəqīmun",
+                "az": "bu, doğru yoldur",
+                "q": "3:51:6-8"
+              }
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "q": "اللَّهُ غَفُورٌ nə deməkdir?",
+            "a": "Allah bağışlayandır",
+            "wrong": ["Allah bağışladı", "Allahın bağışlaması"]
+          },
+          {
+            "q": "\"-dır\" sözü ərəbcə indiki zamanda necə deyilir?",
+            "a": "Deyilmir, iki isim yan-yana gəlir",
+            "wrong": ["كَانَ sözü ilə", "ال ilə"]
+          }
+        ]
+      },
+      {
+        "id": "q8",
+        "title": "Yiyəlik və sifət",
+        "goal": "rabbu-l-ʿāləmīn",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Yiyəlik: iki isim yan-yana gəlir, birinci əl- və tənvin almır, ikincisi adətən -i ilə bitir (kişi cəmində -īnə: الْعَالَمِينَ). Azərbaycan dilinin əksinədir: əvvəl \"Rəbbi\", sonra \"aləmlərin\"."
+          },
+          {
+            "t": "items",
+            "title": "Yiyəlik",
+            "items": [
+              {
+                "ar": "رَبِّ الْعَالَمِينَ",
+                "latin": "rabbi-l-ʿāləmīnə",
+                "az": "aləmlərin Rəbbi",
+                "q": "1:2:3-4"
+              },
+              {
+                "ar": "يَوْمِ الدِّينِ",
+                "latin": "yəvmi-d-dīni",
+                "az": "haqq-hesab günü",
+                "q": "1:4:2-3"
+              },
+              {
+                "ar": "رَسُولَ اللَّهِ",
+                "latin": "rasūla-llāhi",
+                "az": "Allahın elçisi",
+                "q": "4:157:8-9"
+              }
+            ]
+          },
+          {
+            "t": "text",
+            "text": "Sifət isimdən sonra gəlir və ona hər şeydə uyğunlaşır: cinsdə, sayda, sonluqda, əl- artiklində."
+          },
+          {
+            "t": "items",
+            "title": "Sifət",
+            "items": [
+              {
+                "ar": "الصِّرَاطَ الْمُسْتَقِيمَ",
+                "latin": "əṣ-ṣirāṭa-l-mustəqīmə",
+                "az": "doğru yol",
+                "q": "1:6:2-3"
+              },
+              {
+                "ar": "أَجْرٌ عَظِيمٌ",
+                "latin": "əcrun ʿaẓīmun",
+                "az": "böyük mükafat",
+                "q": "3:172:14-15"
+              },
+              {
+                "ar": "عَذَابٌ أَلِيمٌ",
+                "latin": "ʿaẕābun əlīmun",
+                "az": "ağrılı əzab",
+                "q": "2:10:8-9"
+              }
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Sifət harada gəlir?",
+            "a": "İsimdən sonra",
+            "wrong": ["İsimdən əvvəl", "Cümlənin sonunda"]
+          },
+          {
+            "q": "أَجْرٌ عَظِيمٌ birləşməsində sifət hansıdır?",
+            "a": "عَظِيمٌ",
+            "wrong": ["أَجْرٌ"]
+          },
+          {
+            "q": "رَبِّ الْعَالَمِينَ hansı birləşmədir?",
+            "a": "Yiyəlik",
+            "wrong": ["Sifət", "Fel cümləsi"]
+          }
+        ]
+      },
+      {
+        "id": "q9",
+        "title": "Mənim, sənin, onun",
+        "goal": "Bitişik əvəzliklər",
+        "steps": [
+          {
+            "t": "text",
+            "text": "\"Mənim, sənin, onun\" ərəbcə ayrıca söz deyil, sözün sonuna bitişir. Eyni şəkilçilər felə bitişəndə \"məni, səni, onu\" mənası verir (yalnız \"məni\" ـنِي olur)."
+          },
+          {
+            "t": "items",
+            "title": "Rəbb sözü ilə",
+            "items": [
+              {
+                "ar": "رَبِّي",
+                "latin": "rabbī",
+                "az": "mənim Rəbbim",
+                "q": "3:51:3"
+              },
+              {
+                "ar": "رَبُّكَ",
+                "latin": "rabbukə",
+                "az": "sənin Rəbbin",
+                "q": "2:30:3"
+              },
+              {
+                "ar": "رَبُّهُ",
+                "latin": "rabbuhū",
+                "az": "onun Rəbbi",
+                "q": "2:124:4"
+              },
+              {
+                "ar": "رَبَّنَا",
+                "latin": "rabbənā",
+                "az": "Rəbbimiz",
+                "q": "2:127:8"
+              },
+              {
+                "ar": "رَبُّكُمْ",
+                "latin": "rabbukum",
+                "az": "sizin Rəbbiniz",
+                "q": "6:54:10"
+              },
+              {
+                "ar": "رَبُّهُمْ",
+                "latin": "rabbuhum",
+                "az": "onların Rəbbi",
+                "q": "3:195:3"
+              }
+            ]
+          },
+          {
+            "t": "items",
+            "title": "Ön qoşmalarla",
+            "items": [
+              {
+                "ar": "لَهُ",
+                "latin": "ləhū",
+                "az": "ona, onun",
+                "q": "2:102:62"
+              },
+              {
+                "ar": "لَكُمْ",
+                "latin": "ləkum",
+                "az": "sizə, sizin",
+                "q": "2:58:17"
+              },
+              {
+                "ar": "عَلَيْهِمْ",
+                "latin": "ʿaleyhim",
+                "az": "onlara, onların üzərinə",
+                "q": "1:7:4"
+              },
+              {
+                "ar": "فِيهَا",
+                "latin": "fīhā",
+                "az": "onun içində",
+                "q": "2:25:29"
+              }
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Hansı şəkilçi \"bizim\" deməkdir?",
+            "a": "ـنَا",
+            "wrong": ["ـكَ", "ـهُمْ", "ـي"]
+          },
+          {
+            "q": "Hansı şəkilçi \"sənin\" deməkdir?",
+            "a": "ـكَ",
+            "wrong": ["ـهُ", "ـنَا", "ـكُمْ"]
+          }
+        ]
+      },
+      {
+        "id": "q10",
+        "title": "Keçmiş zaman",
+        "goal": "xaləqa, xaləqtu, xaləqnā",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Keçmiş zamanda kimin etdiyi felin sonundan bilinir. Əsas forma \"o etdi\"dir, ona şəkilçilər artırılır."
+          },
+          {
+            "t": "items",
+            "title": "خ ل ق: yaratmaq",
+            "items": [
+              {
+                "ar": "خَلَقَ",
+                "latin": "xaləqa",
+                "az": "o yaratdı",
+                "q": "2:29:3"
+              },
+              {
+                "ar": "خَلَقُوا",
+                "latin": "xaləqū",
+                "az": "onlar yaratdılar",
+                "q": "13:16:33"
+              },
+              {
+                "ar": "خَلَقْتَ",
+                "latin": "xaləqtə",
+                "az": "sən yaratdın",
+                "q": "3:191:15"
+              },
+              {
+                "ar": "خَلَقْتُ",
+                "latin": "xaləqtu",
+                "az": "mən yaratdım",
+                "q": "38:75:8"
+              },
+              {
+                "ar": "خَلَقْنَا",
+                "latin": "xaləqnā",
+                "az": "biz yaratdıq",
+                "q": "7:181:2"
+              }
+            ]
+          },
+          {
+            "t": "text",
+            "text": "Bu şəkilçilər bütün fellərdə eynidir: كَتَبَ yazdı, كَتَبْتُ yazdım, كَتَبْنَا yazdıq."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Felin sonundakı ـنَا kimi bildirir?",
+            "a": "Biz",
+            "wrong": ["Mən", "Onlar", "Sən"]
+          },
+          {
+            "q": "Felin sonundakı ـتُ kimi bildirir?",
+            "a": "Mən",
+            "wrong": ["Sən", "Biz", "O"]
+          },
+          {
+            "q": "Felin sonundakı ـُوا kimi bildirir?",
+            "a": "Onlar",
+            "wrong": ["Biz", "Siz", "O"]
+          }
+        ]
+      },
+      {
+        "id": "q11",
+        "title": "İndiki və gələcək zaman",
+        "goal": "yəʿləmu, təʿləmu, nəʿləmu",
+        "steps": [
+          {
+            "t": "text",
+            "text": "İndiki zamanda felin əvvəlinə bir hərf artırılır: يـ o, تـ sən (yaxud qadın cinsindən \"o\"), أَ mən, نـ biz. Sonda ـُونَ olanda çoxluq bildirir. Eyni forma gələcəyi də ifadə edir."
+          },
+          {
+            "t": "items",
+            "title": "ع ل م: bilmək",
+            "items": [
+              {
+                "ar": "يَعْلَمُ",
+                "latin": "yəʿləmu",
+                "az": "o bilir",
+                "q": "2:77:5"
+              },
+              {
+                "ar": "تَعْلَمُ",
+                "latin": "təʿləmu",
+                "az": "sən bilirsən",
+                "q": "4:113:28"
+              },
+              {
+                "ar": "أَعْلَمُ",
+                "latin": "əʿləmu",
+                "az": "mən bilirəm",
+                "q": "2:30:25"
+              },
+              {
+                "ar": "نَعْلَمُ",
+                "latin": "nəʿləmu",
+                "az": "biz bilirik",
+                "q": "3:167:15"
+              },
+              {
+                "ar": "يَعْلَمُونَ",
+                "latin": "yəʿləmūnə",
+                "az": "onlar bilirlər",
+                "q": "2:13:19"
+              },
+              {
+                "ar": "تَعْلَمُونَ",
+                "latin": "təʿləmūnə",
+                "az": "siz bilirsiniz",
+                "q": "2:22:23"
+              }
+            ]
+          },
+          {
+            "t": "text",
+            "text": "Əvvəlinə سَـ və ya سَوْفَ gələndə məna yalnız gələcək olur: سَيَعْلَمُونَ \"biləcəklər\". أَعْلَمُ sözü bəzi ayələrdə \"daha yaxşı bilən\" mənasında da işlənir."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "نَعْبُدُ felində نـ kimi bildirir?",
+            "a": "Biz",
+            "wrong": ["Mən", "Sən", "Onlar"]
+          },
+          {
+            "q": "Hansı \"siz bilirsiniz\" deməkdir?",
+            "a": "تَعْلَمُونَ",
+            "wrong": ["يَعْلَمُونَ", "نَعْلَمُ"]
+          },
+          {
+            "q": "Felin əvvəlindəki سَـ nə bildirir?",
+            "a": "Gələcək",
+            "wrong": ["Keçmiş", "İnkar"]
+          }
+        ]
+      },
+      {
+        "id": "q12",
+        "title": "Əmr, inkar və sual",
+        "goal": "de! etmirəm. kim?",
+        "steps": [
+          {
+            "t": "text",
+            "text": "Əmr felin qısa formasıdır və sonu adətən sukunla bitir. İnkar üçün müxtəlif sözlər var: لَا indiki zamanı, لَمْ keçmişi, لَنْ gələcəyi inkar edir. لَا qadağa da bildirir: لَا تَحْزَنْ \"kədərlənmə!\""
+          },
+          {
+            "t": "items",
+            "title": "Əmr",
+            "items": [
+              {
+                "ar": "قُلْ",
+                "latin": "qul",
+                "az": "de!",
+                "q": "2:80:8"
+              },
+              {
+                "ar": "اقْرَأْ",
+                "latin": "iqra'",
+                "az": "oxu!",
+                "q": "17:14:1"
+              },
+              {
+                "ar": "اعْبُدُوا",
+                "latin": "uʿbudū",
+                "az": "ibadət edin!",
+                "q": "2:21:3"
+              },
+              {
+                "ar": "اهْدِنَا",
+                "latin": "ihdinā",
+                "az": "bizi yönəlt!",
+                "q": "1:6:1"
+              }
+            ]
+          },
+          {
+            "t": "items",
+            "title": "İnkar",
+            "items": [
+              {
+                "ar": "لَا أَعْبُدُ",
+                "latin": "lā əʿbudu",
+                "az": "ibadət etmirəm",
+                "q": "36:22:3-4"
+              },
+              {
+                "ar": "لَمْ يَلِدْ",
+                "latin": "ləm yəlid",
+                "az": "doğmayıb",
+                "q": "112:3:1-2"
+              }
+            ]
+          },
+          {
+            "t": "items",
+            "title": "Sual",
+            "items": [
+              {
+                "ar": "هَلْ",
+                "latin": "həl",
+                "az": "-mı? (sual)",
+                "q": "2:210:1"
+              },
+              {
+                "ar": "مَا",
+                "latin": "mā",
+                "az": "nə?",
+                "q": "2:17:8"
+              },
+              {
+                "ar": "مَنْ",
+                "latin": "mən",
+                "az": "kim?",
+                "q": "2:62:8"
+              },
+              {
+                "ar": "كَيْفَ",
+                "latin": "keyfə",
+                "az": "necə?",
+                "q": "2:28:1"
+              },
+              {
+                "ar": "أَيْنَ",
+                "latin": "eynə",
+                "az": "harada?",
+                "q": "2:148:7"
+              },
+              {
+                "ar": "مَتَىٰ",
+                "latin": "mətā",
+                "az": "nə vaxt?",
+                "q": "2:214:23"
+              },
+              {
+                "ar": "كَمْ",
+                "latin": "kəm",
+                "az": "neçə?",
+                "q": "2:211:4"
+              }
+            ]
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Keçmişi inkar edən söz hansıdır?",
+            "a": "لَمْ",
+            "wrong": ["لَا", "لَنْ"]
+          },
+          {
+            "q": "Gələcəyi inkar edən söz hansıdır?",
+            "a": "لَنْ",
+            "wrong": ["لَمْ", "لَا"]
+          },
+          {
+            "q": "اقْرَأْ hansı formadır?",
+            "a": "Əmr",
+            "wrong": ["Keçmiş", "İnkar"]
+          }
+        ]
+      }
+    ]
+  }
+]

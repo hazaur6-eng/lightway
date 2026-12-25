@@ -82,6 +82,9 @@ const arabicLearnRoute = createRoute({
   getParentRoute: () => rootRoute,
   path: "/arabic-learn",
   component: ArabicLearnPage,
+  validateSearch: (search: Record<string, unknown>) => ({
+    ders: search.ders as string | undefined,
+  }),
 });
 
 const qiblaRoute = createRoute({
