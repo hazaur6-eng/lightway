@@ -994,7 +994,7 @@ export default function QuranPage() {
             {t("quran")}
           </h1>
           <p className="text-white/60">
-            Quranı tərtiblə oxu — əl-Müz zəmmil 73:4
+            Quranı tərtiblə oxu — əl-Müzzəmmil 73:4
           </p>
         </div>
       </div>
